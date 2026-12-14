@@ -1,0 +1,52 @@
+name: haber
+on:
+  schedule:
+    - cron: "7 * * * *"        # her saat, 7 geçe
+  workflow_dispatch:           # elle deneme butonu
+    inputs:
+      sadece:
+        description: "Nereye atılsın?"
+        type: choice
+        options: [twitter, instagram, tiktok, hepsi]
+        default: twitter
+permissions:
+  contents: write
+concurrency:
+  group: haber
+jobs:
+  at:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kurulum
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-inter
+          pip install pillow numpy
+          git config user.name "haberbot"
+          git config user.email "haberbot@users.noreply.github.com"
+      - name: Haberi ve kartı hazırla
+        run: python bot.py hazirla
+      - name: Videoyu yükle
+        run: |
+          if [ -f bekleyen.json ]; then
+            git add -f kartlar
+            agac=$(git write-tree --prefix=kartlar/)
+            kayit=$(git commit-tree "$agac" -m medya)
+            git push -f origin "$kayit:refs/heads/medya"
+            git reset -q
+            echo "MEDYA_SHA=$kayit" >> "$GITHUB_ENV"
+          fi
+      - name: Paylaş
+        env:
+          BUFFER_API_KEY: ${{ secrets.RZq-Uc534x-rxhCEQZTMO1LWAYKTe8cnG_wm-vDPIJu }}
+          SADECE: ${{ inputs.sadece }}
+        run: python bot.py gonder
+      - name: Kaydı sakla
+        if: always()
+        run: |
+          if [ -f state.json ]; then
+            git add state.json
+            git diff --cached --quiet || { git commit -m "kayit"; git push; }
+          fi
+          
