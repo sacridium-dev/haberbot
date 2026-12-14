@@ -39,7 +39,7 @@ jobs:
           fi
       - name: Paylaş
         env:
-          BUFFER_API_KEY: ${{ secrets.RZq-Uc534x-rxhCEQZTMO1LWAYKTe8cnG_wm-vDPIJu }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           SADECE: ${{ inputs.sadece }}
         run: python bot.py gonder
       - name: Kaydı sakla
