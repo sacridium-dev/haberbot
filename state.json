@@ -16,7 +16,8 @@
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-dunya-turk-dili-ailesi-gunu-mesaji-966665.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-zengezur-koridoruna-katki-sunmaya-haziriz-966668.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-tum-ulkeleri-barisin-tesisine-yonelik-calismalara-destek-saglamaya-davet-ediyorum-966671.html",
-  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-zengezur-imza-torenine-iliskin-paylasim-966681.html"
+  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-zengezur-imza-torenine-iliskin-paylasim-966681.html",
+  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-fransa-cumhurbaskani-macron-ile-gorustu-966687.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -55,6 +56,14 @@
    "prog": 2,
    "tempo": 94,
    "tohum": 701224053
+  },
+  {
+   "ad": "yaylı",
+   "gam": "minör",
+   "ton": 9,
+   "prog": 1,
+   "tempo": 84,
+   "tohum": 596424900
   }
  ]
 }
