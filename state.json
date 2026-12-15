@@ -14,7 +14,8 @@
   "https://www.trthaber.com/haber/turkiye/canakkalede-kamyon-ve-tirlara-feribot-kisitlamasi-966643.html",
   "https://www.trthaber.com/haber/gundem/yasa-disi-ameliyat-sorusturmasi-gece-operasyonlari-ve-apartta-bakim-966661.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-dunya-turk-dili-ailesi-gunu-mesaji-966665.html",
-  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-zengezur-koridoruna-katki-sunmaya-haziriz-966668.html"
+  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-zengezur-koridoruna-katki-sunmaya-haziriz-966668.html",
+  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-tum-ulkeleri-barisin-tesisine-yonelik-calismalara-destek-saglamaya-davet-ediyorum-966671.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -37,6 +38,14 @@
    "prog": 3,
    "tempo": 79,
    "tohum": 213274662
+  },
+  {
+   "ad": "nabız",
+   "gam": "majör",
+   "ton": 0,
+   "prog": 5,
+   "tempo": 105,
+   "tohum": 682783811
   }
  ]
 }
