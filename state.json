@@ -37,7 +37,8 @@
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-yardimcisi-yilmaz-18-trilyon-dolarlik-bir-ekonomimiz-var-966837.html",
   "https://www.trthaber.com/haber/turkiye/ego-otobusu-ile-kamyon-carpisti-14-yarali-966838.html",
   "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-966843.html",
-  "https://www.trthaber.com/haber/gundem/disislerinden-isgalci-israile-tepki-966845.html"
+  "https://www.trthaber.com/haber/gundem/disislerinden-isgalci-israile-tepki-966845.html",
+  "https://www.trthaber.com/haber/turkiye/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-966849.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -244,6 +245,14 @@
    "prog": 3,
    "tempo": 64,
    "tohum": 864923741
+  },
+  {
+   "ad": "gerilim",
+   "gam": "harmonik",
+   "ton": 10,
+   "prog": 4,
+   "tempo": 86,
+   "tohum": 90807027
   }
  ]
 }
