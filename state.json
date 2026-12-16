@@ -27,7 +27,8 @@
   "https://www.trthaber.com/haber/turkiye/54-ilde-nitelikli-dolandiricilik-operasyonu-185-supheli-yakalandi-966760.html",
   "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-pakistandaki-teror-saldirisini-lanetledi-966768.html",
   "https://www.trthaber.com/haber/gundem/antalya-valiligi-rusyadan-gelen-yolcu-ucagina-yapilan-bomba-ihbari-asilsiz-966776.html",
-  "https://www.trthaber.com/haber/gundem/efkan-ala-turkiye-diplomasiyi-kullanarak-sureclere-liderlik-ediyor-966789.html"
+  "https://www.trthaber.com/haber/gundem/efkan-ala-turkiye-diplomasiyi-kullanarak-sureclere-liderlik-ediyor-966789.html",
+  "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-cumhurbaskani-erdoganin-miamideki-temaslarina-iliskin-aciklama-966800.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -154,6 +155,14 @@
    "prog": 2,
    "tempo": 84,
    "tohum": 535080582
+  },
+  {
+   "ad": "nabız",
+   "gam": "minör",
+   "ton": 8,
+   "prog": 4,
+   "tempo": 108,
+   "tohum": 621115195
   }
  ]
 }
