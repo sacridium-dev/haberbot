@@ -23,7 +23,8 @@
   "https://www.trthaber.com/haber/turkiye/pensilvanyali-116-yasindaki-kadin-dunyanin-yasayan-en-yasli-insani-oldu-966718.html",
   "https://www.trthaber.com/haber/turkiye/ankarada-sahte-icki-operasyonu-966715.html",
   "https://www.trthaber.com/haber/gundem/kasif-kozinoglunun-olumu-sorusturmasinda-2-oyuncu-gozaltinda-966729.html",
-  "https://www.trthaber.com/haber/turkiye/istatistikleri-altust-eden-rizeli-12-yilda-3-kez-yorgun-mermiyle-vuruldu-966745.html"
+  "https://www.trthaber.com/haber/turkiye/istatistikleri-altust-eden-rizeli-12-yilda-3-kez-yorgun-mermiyle-vuruldu-966745.html",
+  "https://www.trthaber.com/haber/turkiye/54-ilde-nitelikli-dolandiricilik-operasyonu-185-supheli-yakalandi-966760.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -118,6 +119,14 @@
    "prog": 5,
    "tempo": 85,
    "tohum": 643829660
+  },
+  {
+   "ad": "piyano",
+   "gam": "majör",
+   "ton": 10,
+   "prog": 0,
+   "tempo": 72,
+   "tohum": 508717976
   }
  ]
 }
