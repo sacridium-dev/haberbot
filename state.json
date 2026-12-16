@@ -21,7 +21,8 @@
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-g20-liderler-zirvesinde-diplomasi-trafigi-966687.html",
   "https://www.trthaber.com/haber/gundem/bakan-bayraktar-kuresel-enerji-arz-guvenligine-katki-sunmaya-devam-edecegiz-966685.html",
   "https://www.trthaber.com/haber/turkiye/pensilvanyali-116-yasindaki-kadin-dunyanin-yasayan-en-yasli-insani-oldu-966718.html",
-  "https://www.trthaber.com/haber/turkiye/ankarada-sahte-icki-operasyonu-966715.html"
+  "https://www.trthaber.com/haber/turkiye/ankarada-sahte-icki-operasyonu-966715.html",
+  "https://www.trthaber.com/haber/gundem/kasif-kozinoglunun-olumu-sorusturmasinda-2-oyuncu-gozaltinda-966729.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -100,6 +101,14 @@
    "prog": 0,
    "tempo": 97,
    "tohum": 500540647
+  },
+  {
+   "ad": "nabız",
+   "gam": "harmonik",
+   "ton": 5,
+   "prog": 1,
+   "tempo": 108,
+   "tohum": 989762587
   }
  ]
 }
