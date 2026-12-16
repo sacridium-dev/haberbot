@@ -35,7 +35,8 @@
   "https://www.trthaber.com/haber/turkiye/jandarma-arama-kurtarma-ekipleri-121-kisiyi-kurtardi-966818.html",
   "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-guney-kafkasyada-barisin-tesisi-yonunde-atilan-adimi-memnuniyetle-karsiliyoruz-966825.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-yardimcisi-yilmaz-18-trilyon-dolarlik-bir-ekonomimiz-var-966837.html",
-  "https://www.trthaber.com/haber/turkiye/ego-otobusu-ile-kamyon-carpisti-14-yarali-966838.html"
+  "https://www.trthaber.com/haber/turkiye/ego-otobusu-ile-kamyon-carpisti-14-yarali-966838.html",
+  "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-966843.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -226,6 +227,14 @@
    "prog": 3,
    "tempo": 89,
    "tohum": 899156529
+  },
+  {
+   "ad": "elektronik",
+   "gam": "minör",
+   "ton": 5,
+   "prog": 1,
+   "tempo": 130,
+   "tohum": 572274377
   }
  ]
 }
