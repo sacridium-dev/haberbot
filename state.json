@@ -22,7 +22,8 @@
   "https://www.trthaber.com/haber/gundem/bakan-bayraktar-kuresel-enerji-arz-guvenligine-katki-sunmaya-devam-edecegiz-966685.html",
   "https://www.trthaber.com/haber/turkiye/pensilvanyali-116-yasindaki-kadin-dunyanin-yasayan-en-yasli-insani-oldu-966718.html",
   "https://www.trthaber.com/haber/turkiye/ankarada-sahte-icki-operasyonu-966715.html",
-  "https://www.trthaber.com/haber/gundem/kasif-kozinoglunun-olumu-sorusturmasinda-2-oyuncu-gozaltinda-966729.html"
+  "https://www.trthaber.com/haber/gundem/kasif-kozinoglunun-olumu-sorusturmasinda-2-oyuncu-gozaltinda-966729.html",
+  "https://www.trthaber.com/haber/turkiye/istatistikleri-altust-eden-rizeli-12-yilda-3-kez-yorgun-mermiyle-vuruldu-966745.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -109,6 +110,14 @@
    "prog": 1,
    "tempo": 108,
    "tohum": 989762587
+  },
+  {
+   "ad": "zil",
+   "gam": "dorian",
+   "ton": 2,
+   "prog": 5,
+   "tempo": 85,
+   "tohum": 643829660
   }
  ]
 }
