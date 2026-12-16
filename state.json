@@ -28,7 +28,8 @@
   "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-pakistandaki-teror-saldirisini-lanetledi-966768.html",
   "https://www.trthaber.com/haber/gundem/antalya-valiligi-rusyadan-gelen-yolcu-ucagina-yapilan-bomba-ihbari-asilsiz-966776.html",
   "https://www.trthaber.com/haber/gundem/efkan-ala-turkiye-diplomasiyi-kullanarak-sureclere-liderlik-ediyor-966789.html",
-  "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-cumhurbaskani-erdoganin-miamideki-temaslarina-iliskin-aciklama-966800.html"
+  "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-cumhurbaskani-erdoganin-miamideki-temaslarina-iliskin-aciklama-966800.html",
+  "https://www.trthaber.com/haber/turkiye/sanliurfada-gocmen-kacakciligi-operasyonu-37-supheli-yakalandi-966808.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -163,6 +164,14 @@
    "prog": 4,
    "tempo": 108,
    "tohum": 621115195
+  },
+  {
+   "ad": "piyano",
+   "gam": "minör",
+   "ton": 2,
+   "prog": 1,
+   "tempo": 75,
+   "tohum": 255979051
   }
  ]
 }
