@@ -20,7 +20,8 @@
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-fransa-cumhurbaskani-macron-ile-gorustu-966687.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-g20-liderler-zirvesinde-diplomasi-trafigi-966687.html",
   "https://www.trthaber.com/haber/gundem/bakan-bayraktar-kuresel-enerji-arz-guvenligine-katki-sunmaya-devam-edecegiz-966685.html",
-  "https://www.trthaber.com/haber/turkiye/pensilvanyali-116-yasindaki-kadin-dunyanin-yasayan-en-yasli-insani-oldu-966718.html"
+  "https://www.trthaber.com/haber/turkiye/pensilvanyali-116-yasindaki-kadin-dunyanin-yasayan-en-yasli-insani-oldu-966718.html",
+  "https://www.trthaber.com/haber/turkiye/ankarada-sahte-icki-operasyonu-966715.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -91,6 +92,14 @@
    "prog": 5,
    "tempo": 121,
    "tohum": 148228630
+  },
+  {
+   "ad": "gerilim",
+   "gam": "harmonik",
+   "ton": 3,
+   "prog": 0,
+   "tempo": 97,
+   "tohum": 500540647
   }
  ]
 }
