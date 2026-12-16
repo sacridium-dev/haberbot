@@ -36,7 +36,8 @@
   "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-guney-kafkasyada-barisin-tesisi-yonunde-atilan-adimi-memnuniyetle-karsiliyoruz-966825.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-yardimcisi-yilmaz-18-trilyon-dolarlik-bir-ekonomimiz-var-966837.html",
   "https://www.trthaber.com/haber/turkiye/ego-otobusu-ile-kamyon-carpisti-14-yarali-966838.html",
-  "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-966843.html"
+  "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-966843.html",
+  "https://www.trthaber.com/haber/gundem/disislerinden-isgalci-israile-tepki-966845.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -235,6 +236,14 @@
    "prog": 1,
    "tempo": 130,
    "tohum": 572274377
+  },
+  {
+   "ad": "piyano",
+   "gam": "dorian",
+   "ton": 3,
+   "prog": 3,
+   "tempo": 64,
+   "tohum": 864923741
   }
  ]
 }
