@@ -25,7 +25,8 @@
   "https://www.trthaber.com/haber/gundem/kasif-kozinoglunun-olumu-sorusturmasinda-2-oyuncu-gozaltinda-966729.html",
   "https://www.trthaber.com/haber/turkiye/istatistikleri-altust-eden-rizeli-12-yilda-3-kez-yorgun-mermiyle-vuruldu-966745.html",
   "https://www.trthaber.com/haber/turkiye/54-ilde-nitelikli-dolandiricilik-operasyonu-185-supheli-yakalandi-966760.html",
-  "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-pakistandaki-teror-saldirisini-lanetledi-966768.html"
+  "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-pakistandaki-teror-saldirisini-lanetledi-966768.html",
+  "https://www.trthaber.com/haber/gundem/antalya-valiligi-rusyadan-gelen-yolcu-ucagina-yapilan-bomba-ihbari-asilsiz-966776.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -136,6 +137,14 @@
    "prog": 3,
    "tempo": 122,
    "tohum": 993685636
+  },
+  {
+   "ad": "gerilim",
+   "gam": "minör",
+   "ton": 6,
+   "prog": 0,
+   "tempo": 96,
+   "tohum": 117608722
   }
  ]
 }
