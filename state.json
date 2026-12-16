@@ -38,7 +38,8 @@
   "https://www.trthaber.com/haber/turkiye/ego-otobusu-ile-kamyon-carpisti-14-yarali-966838.html",
   "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-966843.html",
   "https://www.trthaber.com/haber/gundem/disislerinden-isgalci-israile-tepki-966845.html",
-  "https://www.trthaber.com/haber/turkiye/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-966849.html"
+  "https://www.trthaber.com/haber/turkiye/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-966849.html",
+  "https://www.trthaber.com/haber/gundem/cumhurbaskanliginin-2027-butcesi-kabul-edildi-966844.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -253,6 +254,14 @@
    "prog": 4,
    "tempo": 86,
    "tohum": 90807027
+  },
+  {
+   "ad": "nabız",
+   "gam": "majör",
+   "ton": 11,
+   "prog": 3,
+   "tempo": 102,
+   "tohum": 980603018
   }
  ]
 }
