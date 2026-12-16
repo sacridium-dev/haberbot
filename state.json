@@ -31,7 +31,8 @@
   "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-cumhurbaskani-erdoganin-miamideki-temaslarina-iliskin-aciklama-966800.html",
   "https://www.trthaber.com/haber/turkiye/sanliurfada-gocmen-kacakciligi-operasyonu-37-supheli-yakalandi-966808.html",
   "https://www.trthaber.com/haber/turkiye/balikesirde-4-buyuklugunde-deprem-966816.html",
-  "https://www.trthaber.com/haber/gundem/emine-erdogandan-g20-liderler-zirvesi-paylasimi-966817.html"
+  "https://www.trthaber.com/haber/gundem/emine-erdogandan-g20-liderler-zirvesi-paylasimi-966817.html",
+  "https://www.trthaber.com/haber/turkiye/jandarma-arama-kurtarma-ekipleri-121-kisiyi-kurtardi-966818.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -190,6 +191,14 @@
    "prog": 2,
    "tempo": 124,
    "tohum": 866768897
+  },
+  {
+   "ad": "yaylı",
+   "gam": "harmonik",
+   "ton": 4,
+   "prog": 4,
+   "tempo": 82,
+   "tohum": 340421155
   }
  ]
 }
