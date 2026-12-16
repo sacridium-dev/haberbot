@@ -30,7 +30,8 @@
   "https://www.trthaber.com/haber/gundem/efkan-ala-turkiye-diplomasiyi-kullanarak-sureclere-liderlik-ediyor-966789.html",
   "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-cumhurbaskani-erdoganin-miamideki-temaslarina-iliskin-aciklama-966800.html",
   "https://www.trthaber.com/haber/turkiye/sanliurfada-gocmen-kacakciligi-operasyonu-37-supheli-yakalandi-966808.html",
-  "https://www.trthaber.com/haber/turkiye/balikesirde-4-buyuklugunde-deprem-966816.html"
+  "https://www.trthaber.com/haber/turkiye/balikesirde-4-buyuklugunde-deprem-966816.html",
+  "https://www.trthaber.com/haber/gundem/emine-erdogandan-g20-liderler-zirvesi-paylasimi-966817.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -181,6 +182,14 @@
    "prog": 4,
    "tempo": 86,
    "tohum": 413556465
+  },
+  {
+   "ad": "elektronik",
+   "gam": "frig",
+   "ton": 3,
+   "prog": 2,
+   "tempo": 124,
+   "tohum": 866768897
   }
  ]
 }
