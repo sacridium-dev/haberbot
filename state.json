@@ -40,7 +40,8 @@
   "https://www.trthaber.com/haber/gundem/disislerinden-isgalci-israile-tepki-966845.html",
   "https://www.trthaber.com/haber/turkiye/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-966849.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskanliginin-2027-butcesi-kabul-edildi-966844.html",
-  "https://www.trthaber.com/haber/gundem/tbmm-baskani-kurtulmus-terorsuz-turkiye-meselesini-basariyla-gerceklestirecegiz-966841.html"
+  "https://www.trthaber.com/haber/gundem/tbmm-baskani-kurtulmus-terorsuz-turkiye-meselesini-basariyla-gerceklestirecegiz-966841.html",
+  "https://www.trthaber.com/haber/turkiye/yaylada-mahsur-kalan-12-kisinin-yardimina-ekipler-kostu-966861.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -271,6 +272,14 @@
    "prog": 4,
    "tempo": 86,
    "tohum": 926059504
+  },
+  {
+   "ad": "elektronik",
+   "gam": "dorian",
+   "ton": 7,
+   "prog": 4,
+   "tempo": 127,
+   "tohum": 76758213
   }
  ]
 }
