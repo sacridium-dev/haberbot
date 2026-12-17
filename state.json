@@ -41,7 +41,8 @@
   "https://www.trthaber.com/haber/turkiye/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-966849.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskanliginin-2027-butcesi-kabul-edildi-966844.html",
   "https://www.trthaber.com/haber/gundem/tbmm-baskani-kurtulmus-terorsuz-turkiye-meselesini-basariyla-gerceklestirecegiz-966841.html",
-  "https://www.trthaber.com/haber/turkiye/yaylada-mahsur-kalan-12-kisinin-yardimina-ekipler-kostu-966861.html"
+  "https://www.trthaber.com/haber/turkiye/yaylada-mahsur-kalan-12-kisinin-yardimina-ekipler-kostu-966861.html",
+  "https://www.trthaber.com/haber/turkiye/yeni-yilda-market-posetleri-1-lira-30-kurus-olacak-966852.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -280,6 +281,14 @@
    "prog": 4,
    "tempo": 127,
    "tohum": 76758213
+  },
+  {
+   "ad": "piyano",
+   "gam": "majör",
+   "ton": 3,
+   "prog": 4,
+   "tempo": 72,
+   "tohum": 139452259
   }
  ]
 }
