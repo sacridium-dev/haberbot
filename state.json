@@ -59,7 +59,8 @@
   "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-uyesi-turkiyeye-getirildi-966989.html",
   "https://www.trthaber.com/haber/turkiye/sivasta-tasimali-egitime-ara-verildi-966993.html",
   "https://www.trthaber.com/haber/turkiye/sivasin-karadenize-acilan-kapisi-trafige-aciliyor-966994.html",
-  "https://www.trthaber.com/haber/gundem/bakan-bayraktar-turkiyenin-nukleer-enerjiye-sahip-olmasi-gerekiyor-966999.html"
+  "https://www.trthaber.com/haber/gundem/bakan-bayraktar-turkiyenin-nukleer-enerjiye-sahip-olmasi-gerekiyor-966999.html",
+  "https://www.trthaber.com/haber/gundem/bakan-ciftci-insana-ayirdigimiz-vakit-insanligimiza-ayirdigimiz-vakittir-966990.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -442,6 +443,14 @@
    "prog": 3,
    "tempo": 71,
    "tohum": 685550804
+  },
+  {
+   "ad": "nabız",
+   "gam": "dorian",
+   "ton": 1,
+   "prog": 0,
+   "tempo": 107,
+   "tohum": 720192997
   }
  ]
 }
