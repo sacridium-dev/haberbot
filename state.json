@@ -53,7 +53,8 @@
   "https://www.trthaber.com/haber/turkiye/izmirde-iscilerin-kaldigi-konteynerde-yangin-cikti-966964.html",
   "https://www.trthaber.com/haber/turkiye/ambulans-ile-otomobil-carpisti-5-yarali-966967.html",
   "https://www.trthaber.com/haber/turkiye/atasehirde-santiyede-yangin-966977.html",
-  "https://www.trthaber.com/haber/turkiye/adanada-bir-apartmanin-istinat-duvari-coktu-966975.html"
+  "https://www.trthaber.com/haber/turkiye/adanada-bir-apartmanin-istinat-duvari-coktu-966975.html",
+  "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-dijital-alan-bir-milli-guvenlik-ve-beka-meselesidir-966982.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -388,6 +389,14 @@
    "prog": 0,
    "tempo": 78,
    "tohum": 580033471
+  },
+  {
+   "ad": "nabız",
+   "gam": "dorian",
+   "ton": 5,
+   "prog": 4,
+   "tempo": 97,
+   "tohum": 702953814
   }
  ]
 }
