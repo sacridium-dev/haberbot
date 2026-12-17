@@ -49,7 +49,8 @@
   "https://www.trthaber.com/haber/turkiye/hakkaride-j-iha-operasyonu-406-kilo-uyusturucu-ele-gecirildi-966918.html",
   "https://www.trthaber.com/haber/turkiye/firari-hukumlu-sosyal-medyadan-canli-yayin-yaparken-yakalandi-966931.html",
   "https://www.trthaber.com/haber/turkiye/avrupanin-en-yogun-10-havalimanindan-ikisi-istanbulda-966942.html",
-  "https://www.trthaber.com/haber/gundem/imamoglu-diploma-sorusturmasinda-yeni-gelisme-966948.html"
+  "https://www.trthaber.com/haber/gundem/imamoglu-diploma-sorusturmasinda-yeni-gelisme-966948.html",
+  "https://www.trthaber.com/haber/turkiye/izmirde-iscilerin-kaldigi-konteynerde-yangin-cikti-966964.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -352,6 +353,14 @@
    "prog": 2,
    "tempo": 112,
    "tohum": 526750470
+  },
+  {
+   "ad": "yaylı",
+   "gam": "minör",
+   "ton": 11,
+   "prog": 1,
+   "tempo": 90,
+   "tohum": 77650691
   }
  ]
 }
