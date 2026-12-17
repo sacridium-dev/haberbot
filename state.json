@@ -60,7 +60,8 @@
   "https://www.trthaber.com/haber/turkiye/sivasta-tasimali-egitime-ara-verildi-966993.html",
   "https://www.trthaber.com/haber/turkiye/sivasin-karadenize-acilan-kapisi-trafige-aciliyor-966994.html",
   "https://www.trthaber.com/haber/gundem/bakan-bayraktar-turkiyenin-nukleer-enerjiye-sahip-olmasi-gerekiyor-966999.html",
-  "https://www.trthaber.com/haber/gundem/bakan-ciftci-insana-ayirdigimiz-vakit-insanligimiza-ayirdigimiz-vakittir-966990.html"
+  "https://www.trthaber.com/haber/gundem/bakan-ciftci-insana-ayirdigimiz-vakit-insanligimiza-ayirdigimiz-vakittir-966990.html",
+  "https://www.trthaber.com/haber/gundem/bakan-ersoy-mevlananin-merhamet-ve-adalet-cagrisina-her-zamankinden-daha-fazla-ihtiyacimiz-var-966988.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -451,6 +452,14 @@
    "prog": 0,
    "tempo": 107,
    "tohum": 720192997
+  },
+  {
+   "ad": "yaylı",
+   "gam": "harmonik",
+   "ton": 7,
+   "prog": 4,
+   "tempo": 79,
+   "tohum": 902466198
   }
  ]
 }
