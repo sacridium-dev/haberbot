@@ -46,7 +46,8 @@
   "https://www.trthaber.com/haber/turkiye/istanbulda-devrilen-kamyonet-uzun-kuyruklara-sebep-oldu-966878.html",
   "https://www.trthaber.com/haber/turkiye/gokceada-agir-ceza-mahkemesi-yonunden-kesan-agir-ceza-mahkemesine-baglandi-966883.html",
   "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-isgalci-israile-tepki-966899.html",
-  "https://www.trthaber.com/haber/turkiye/hakkaride-j-iha-operasyonu-406-kilo-uyusturucu-ele-gecirildi-966918.html"
+  "https://www.trthaber.com/haber/turkiye/hakkaride-j-iha-operasyonu-406-kilo-uyusturucu-ele-gecirildi-966918.html",
+  "https://www.trthaber.com/haber/turkiye/firari-hukumlu-sosyal-medyadan-canli-yayin-yaparken-yakalandi-966931.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -325,6 +326,14 @@
    "prog": 5,
    "tempo": 82,
    "tohum": 752480558
+  },
+  {
+   "ad": "piyano",
+   "gam": "minör",
+   "ton": 4,
+   "prog": 3,
+   "tempo": 67,
+   "tohum": 471426047
   }
  ]
 }
