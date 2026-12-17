@@ -56,7 +56,8 @@
   "https://www.trthaber.com/haber/turkiye/adanada-bir-apartmanin-istinat-duvari-coktu-966975.html",
   "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-dijital-alan-bir-milli-guvenlik-ve-beka-meselesidir-966982.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji-966986.html",
-  "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-uyesi-turkiyeye-getirildi-966989.html"
+  "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-uyesi-turkiyeye-getirildi-966989.html",
+  "https://www.trthaber.com/haber/turkiye/sivasta-tasimali-egitime-ara-verildi-966993.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -415,6 +416,14 @@
    "prog": 2,
    "tempo": 119,
    "tohum": 21105541
+  },
+  {
+   "ad": "piyano",
+   "gam": "majör",
+   "ton": 8,
+   "prog": 5,
+   "tempo": 68,
+   "tohum": 302941816
   }
  ]
 }
