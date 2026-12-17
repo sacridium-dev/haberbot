@@ -58,7 +58,8 @@
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji-966986.html",
   "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-uyesi-turkiyeye-getirildi-966989.html",
   "https://www.trthaber.com/haber/turkiye/sivasta-tasimali-egitime-ara-verildi-966993.html",
-  "https://www.trthaber.com/haber/turkiye/sivasin-karadenize-acilan-kapisi-trafige-aciliyor-966994.html"
+  "https://www.trthaber.com/haber/turkiye/sivasin-karadenize-acilan-kapisi-trafige-aciliyor-966994.html",
+  "https://www.trthaber.com/haber/gundem/bakan-bayraktar-turkiyenin-nukleer-enerjiye-sahip-olmasi-gerekiyor-966999.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -433,6 +434,14 @@
    "prog": 4,
    "tempo": 91,
    "tohum": 374159005
+  },
+  {
+   "ad": "zil",
+   "gam": "dorian",
+   "ton": 2,
+   "prog": 3,
+   "tempo": 71,
+   "tohum": 685550804
   }
  ]
 }
