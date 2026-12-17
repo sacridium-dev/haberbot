@@ -44,7 +44,8 @@
   "https://www.trthaber.com/haber/turkiye/yaylada-mahsur-kalan-12-kisinin-yardimina-ekipler-kostu-966861.html",
   "https://www.trthaber.com/haber/turkiye/yeni-yilda-market-posetleri-1-lira-30-kurus-olacak-966852.html",
   "https://www.trthaber.com/haber/turkiye/istanbulda-devrilen-kamyonet-uzun-kuyruklara-sebep-oldu-966878.html",
-  "https://www.trthaber.com/haber/turkiye/gokceada-agir-ceza-mahkemesi-yonunden-kesan-agir-ceza-mahkemesine-baglandi-966883.html"
+  "https://www.trthaber.com/haber/turkiye/gokceada-agir-ceza-mahkemesi-yonunden-kesan-agir-ceza-mahkemesine-baglandi-966883.html",
+  "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-isgalci-israile-tepki-966899.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -307,6 +308,14 @@
    "prog": 3,
    "tempo": 105,
    "tohum": 753133318
+  },
+  {
+   "ad": "yaylı",
+   "gam": "majör",
+   "ton": 0,
+   "prog": 3,
+   "tempo": 72,
+   "tohum": 981475602
   }
  ]
 }
