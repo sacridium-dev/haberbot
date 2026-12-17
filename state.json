@@ -55,7 +55,8 @@
   "https://www.trthaber.com/haber/turkiye/atasehirde-santiyede-yangin-966977.html",
   "https://www.trthaber.com/haber/turkiye/adanada-bir-apartmanin-istinat-duvari-coktu-966975.html",
   "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-dijital-alan-bir-milli-guvenlik-ve-beka-meselesidir-966982.html",
-  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji-966986.html"
+  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji-966986.html",
+  "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-uyesi-turkiyeye-getirildi-966989.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -406,6 +407,14 @@
    "prog": 3,
    "tempo": 88,
    "tohum": 841591841
+  },
+  {
+   "ad": "elektronik",
+   "gam": "minör",
+   "ton": 11,
+   "prog": 2,
+   "tempo": 119,
+   "tohum": 21105541
   }
  ]
 }
