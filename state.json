@@ -75,7 +75,8 @@
   "https://www.trthaber.com/haber/gundem/r4-grubu-disisleri-bakanlari-toplantisi-sonrasi-ortak-aciklama-967101.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-burcu-koksali-kabul-etti-967107.html",
   "https://www.trthaber.com/haber/gundem/bakan-kurum-izmire-mujdelerimizi-cumhurbaskanimiz-onumuzdeki-gunlerde-paylasacak-967108.html",
-  "https://www.trthaber.com/haber/turkiye/ankarada-16-duzensiz-gocmen-yakalandi-967114.html"
+  "https://www.trthaber.com/haber/turkiye/ankarada-16-duzensiz-gocmen-yakalandi-967114.html",
+  "https://www.trthaber.com/haber/turkiye/mugla-merkezli-11-ilde-uyusturucu-operasyonu-98-gozalti-967116.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -586,6 +587,14 @@
    "prog": 0,
    "tempo": 120,
    "tohum": 542866984
+  },
+  {
+   "ad": "nabız",
+   "gam": "minör",
+   "ton": 4,
+   "prog": 3,
+   "tempo": 110,
+   "tohum": 985306541
   }
  ]
 }
