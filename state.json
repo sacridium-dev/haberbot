@@ -62,7 +62,8 @@
   "https://www.trthaber.com/haber/gundem/bakan-bayraktar-turkiyenin-nukleer-enerjiye-sahip-olmasi-gerekiyor-966999.html",
   "https://www.trthaber.com/haber/gundem/bakan-ciftci-insana-ayirdigimiz-vakit-insanligimiza-ayirdigimiz-vakittir-966990.html",
   "https://www.trthaber.com/haber/gundem/bakan-ersoy-mevlananin-merhamet-ve-adalet-cagrisina-her-zamankinden-daha-fazla-ihtiyacimiz-var-966988.html",
-  "https://www.trthaber.com/haber/turkiye/eskisehirde-alkollu-surucu-park-halindeki-4-araca-carpti-967003.html"
+  "https://www.trthaber.com/haber/turkiye/eskisehirde-alkollu-surucu-park-halindeki-4-araca-carpti-967003.html",
+  "https://www.trthaber.com/haber/turkiye/hafta-sonu-hava-nasil-olacak-967006.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -469,6 +470,14 @@
    "prog": 1,
    "tempo": 129,
    "tohum": 69432534
+  },
+  {
+   "ad": "piyano",
+   "gam": "majör",
+   "ton": 6,
+   "prog": 5,
+   "tempo": 78,
+   "tohum": 834437128
   }
  ]
 }
