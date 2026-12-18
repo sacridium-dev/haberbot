@@ -68,7 +68,8 @@
   "https://www.trthaber.com/haber/gundem/icisleri-bakani-ciftci-yasa-disi-bahisle-mucadelemizi-surduruyoruz-967034.html",
   "https://www.trthaber.com/haber/gundem/hakemler-dosyasi-sorusturmasinda-6-supheli-gozaltina-alindi-967049.html",
   "https://www.trthaber.com/haber/turkiye/ankarada-suc-orgutleriyle-irtibatli-gruplara-operasyon-13-gozalti-967063.html",
-  "https://www.trthaber.com/haber/turkiye/turkiyede-15-yas-ve-uzeri-her-4-kisiden-1i-duzenli-spor-yapiyor-967067.html"
+  "https://www.trthaber.com/haber/turkiye/turkiyede-15-yas-ve-uzeri-her-4-kisiden-1i-duzenli-spor-yapiyor-967067.html",
+  "https://www.trthaber.com/haber/turkiye/ankarada-yeni-nesil-suc-orgutlerine-operasyon-12-gozalti-967072.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -523,6 +524,14 @@
    "prog": 3,
    "tempo": 130,
    "tohum": 796918930
+  },
+  {
+   "ad": "piyano",
+   "gam": "dorian",
+   "ton": 2,
+   "prog": 2,
+   "tempo": 80,
+   "tohum": 653431013
   }
  ]
 }
