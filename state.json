@@ -66,7 +66,8 @@
   "https://www.trthaber.com/haber/turkiye/hafta-sonu-hava-nasil-olacak-967006.html",
   "https://www.trthaber.com/haber/turkiye/istanbulda-silahli-suc-orgutune-operasyon-39-supheli-yakalandi-967026.html",
   "https://www.trthaber.com/haber/gundem/icisleri-bakani-ciftci-yasa-disi-bahisle-mucadelemizi-surduruyoruz-967034.html",
-  "https://www.trthaber.com/haber/gundem/hakemler-dosyasi-sorusturmasinda-6-supheli-gozaltina-alindi-967049.html"
+  "https://www.trthaber.com/haber/gundem/hakemler-dosyasi-sorusturmasinda-6-supheli-gozaltina-alindi-967049.html",
+  "https://www.trthaber.com/haber/turkiye/ankarada-suc-orgutleriyle-irtibatli-gruplara-operasyon-13-gozalti-967063.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -505,6 +506,14 @@
    "prog": 1,
    "tempo": 111,
    "tohum": 341368413
+  },
+  {
+   "ad": "yaylı",
+   "gam": "majör",
+   "ton": 1,
+   "prog": 2,
+   "tempo": 72,
+   "tohum": 472349590
   }
  ]
 }
