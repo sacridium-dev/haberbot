@@ -76,7 +76,8 @@
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-burcu-koksali-kabul-etti-967107.html",
   "https://www.trthaber.com/haber/gundem/bakan-kurum-izmire-mujdelerimizi-cumhurbaskanimiz-onumuzdeki-gunlerde-paylasacak-967108.html",
   "https://www.trthaber.com/haber/turkiye/ankarada-16-duzensiz-gocmen-yakalandi-967114.html",
-  "https://www.trthaber.com/haber/turkiye/mugla-merkezli-11-ilde-uyusturucu-operasyonu-98-gozalti-967116.html"
+  "https://www.trthaber.com/haber/turkiye/mugla-merkezli-11-ilde-uyusturucu-operasyonu-98-gozalti-967116.html",
+  "https://www.trthaber.com/haber/gundem/bakan-gurlek-istanbul-bam-ve-istanbul-anadolu-adliyesini-ziyaret-etti-967118.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -595,6 +596,14 @@
    "prog": 3,
    "tempo": 110,
    "tohum": 985306541
+  },
+  {
+   "ad": "zil",
+   "gam": "dorian",
+   "ton": 9,
+   "prog": 5,
+   "tempo": 88,
+   "tohum": 162577584
   }
  ]
 }
