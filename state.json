@@ -70,7 +70,8 @@
   "https://www.trthaber.com/haber/turkiye/ankarada-suc-orgutleriyle-irtibatli-gruplara-operasyon-13-gozalti-967063.html",
   "https://www.trthaber.com/haber/turkiye/turkiyede-15-yas-ve-uzeri-her-4-kisiden-1i-duzenli-spor-yapiyor-967067.html",
   "https://www.trthaber.com/haber/turkiye/ankarada-yeni-nesil-suc-orgutlerine-operasyon-12-gozalti-967072.html",
-  "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-fatih-uzunyayla-turkiyeye-getirildi-967076.html"
+  "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-fatih-uzunyayla-turkiyeye-getirildi-967076.html",
+  "https://www.trthaber.com/haber/turkiye/gorme-engelli-ogrenciye-uygun-kosul-saglamayan-universiteye-ayrimcilik-cezasi-967092.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -541,6 +542,14 @@
    "prog": 3,
    "tempo": 71,
    "tohum": 959494704
+  },
+  {
+   "ad": "nabız",
+   "gam": "minör",
+   "ton": 5,
+   "prog": 2,
+   "tempo": 97,
+   "tohum": 965012769
   }
  ]
 }
