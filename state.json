@@ -72,7 +72,8 @@
   "https://www.trthaber.com/haber/turkiye/ankarada-yeni-nesil-suc-orgutlerine-operasyon-12-gozalti-967072.html",
   "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-fatih-uzunyayla-turkiyeye-getirildi-967076.html",
   "https://www.trthaber.com/haber/turkiye/gorme-engelli-ogrenciye-uygun-kosul-saglamayan-universiteye-ayrimcilik-cezasi-967092.html",
-  "https://www.trthaber.com/haber/gundem/r4-grubu-disisleri-bakanlari-toplantisi-sonrasi-ortak-aciklama-967101.html"
+  "https://www.trthaber.com/haber/gundem/r4-grubu-disisleri-bakanlari-toplantisi-sonrasi-ortak-aciklama-967101.html",
+  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-burcu-koksali-kabul-etti-967107.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -559,6 +560,14 @@
    "prog": 2,
    "tempo": 88,
    "tohum": 779320720
+  },
+  {
+   "ad": "gerilim",
+   "gam": "minör",
+   "ton": 0,
+   "prog": 4,
+   "tempo": 97,
+   "tohum": 835145764
   }
  ]
 }
