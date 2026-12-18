@@ -80,7 +80,8 @@
   "https://www.trthaber.com/haber/gundem/bakan-gurlek-istanbul-bam-ve-istanbul-anadolu-adliyesini-ziyaret-etti-967118.html",
   "https://www.trthaber.com/haber/gundem/r4-e4-toplantisinin-ardindan-ortak-bildiri-yayimlandi-967121.html",
   "https://www.trthaber.com/haber/gundem/bakan-fidan-turkiye-olarak-yapici-ve-oncu-rolumuzu-kararlilikla-surdurecegiz-967125.html",
-  "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html"
+  "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html",
+  "https://www.trthaber.com/haber/gundem/bakan-fidan-bolgesel-krizler-birbirini-tetikliyor-967130.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -631,6 +632,14 @@
    "prog": 2,
    "tempo": 129,
    "tohum": 638514820
+  },
+  {
+   "ad": "piyano",
+   "gam": "dorian",
+   "ton": 8,
+   "prog": 3,
+   "tempo": 81,
+   "tohum": 210996320
   }
  ]
 }
