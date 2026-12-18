@@ -65,7 +65,8 @@
   "https://www.trthaber.com/haber/turkiye/eskisehirde-alkollu-surucu-park-halindeki-4-araca-carpti-967003.html",
   "https://www.trthaber.com/haber/turkiye/hafta-sonu-hava-nasil-olacak-967006.html",
   "https://www.trthaber.com/haber/turkiye/istanbulda-silahli-suc-orgutune-operasyon-39-supheli-yakalandi-967026.html",
-  "https://www.trthaber.com/haber/gundem/icisleri-bakani-ciftci-yasa-disi-bahisle-mucadelemizi-surduruyoruz-967034.html"
+  "https://www.trthaber.com/haber/gundem/icisleri-bakani-ciftci-yasa-disi-bahisle-mucadelemizi-surduruyoruz-967034.html",
+  "https://www.trthaber.com/haber/gundem/hakemler-dosyasi-sorusturmasinda-6-supheli-gozaltina-alindi-967049.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -496,6 +497,14 @@
    "prog": 4,
    "tempo": 84,
    "tohum": 70856962
+  },
+  {
+   "ad": "nabız",
+   "gam": "dorian",
+   "ton": 5,
+   "prog": 1,
+   "tempo": 111,
+   "tohum": 341368413
   }
  ]
 }
