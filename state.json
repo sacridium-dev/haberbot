@@ -86,7 +86,8 @@
   "https://www.trthaber.com/haber/turkiye/istanbulda-temel-kazisi-sirasinda-hasar-goren-bina-tahliye-edildi-967137.html",
   "https://www.trthaber.com/haber/turkiye/sigorta-sirketinin-odemedigi-manevi-tazminati-hakem-heyeti-karariyla-aldi-967141.html",
   "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-yoneticisi-lider-camgoz-turkiyeye-getiriliyor-967150.html",
-  "https://www.trthaber.com/haber/turkiye/ardahanin-gole-ilcesi-eksi-312-dereceyle-turkiyenin-en-soguk-yeri-oldu-967159.html"
+  "https://www.trthaber.com/haber/turkiye/ardahanin-gole-ilcesi-eksi-312-dereceyle-turkiyenin-en-soguk-yeri-oldu-967159.html",
+  "https://www.trthaber.com/haber/gundem/mhpde-kurultay-tarihi-belli-oldu-967162.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -685,6 +686,14 @@
    "prog": 1,
    "tempo": 81,
    "tohum": 616898485
+  },
+  {
+   "ad": "zil",
+   "gam": "majör",
+   "ton": 2,
+   "prog": 3,
+   "tempo": 89,
+   "tohum": 318950409
   }
  ]
 }
