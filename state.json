@@ -92,7 +92,8 @@
   "https://www.trthaber.com/haber/gundem/70-ilde-dev-yasa-disi-bahis-ve-kumar-operasyonu-781-supheli-tutuklandi-967171.html",
   "https://www.trthaber.com/haber/turkiye/kasimda-yagislar-gecen-yila-gore-yuzde-100den-fazla-artti-967172.html",
   "https://www.trthaber.com/haber/turkiye/bagcilarda-3-katli-binanin-catisinda-yangin-cikti-967176.html",
-  "https://www.trthaber.com/haber/turkiye/yikanmak-uzere-firmaya-gonderilen-halinin-icinden-altin-cikti-967180.html"
+  "https://www.trthaber.com/haber/turkiye/yikanmak-uzere-firmaya-gonderilen-halinin-icinden-altin-cikti-967180.html",
+  "https://www.trthaber.com/haber/gundem/bakan-fidan-balkan-ulkelerinde-gorevli-buyukelcilerle-gorustu-967181.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -739,6 +740,14 @@
    "prog": 3,
    "tempo": 125,
    "tohum": 540596081
+  },
+  {
+   "ad": "nabız",
+   "gam": "harmonik",
+   "ton": 1,
+   "prog": 0,
+   "tempo": 109,
+   "tohum": 808312779
   }
  ]
 }
