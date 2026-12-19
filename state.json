@@ -88,7 +88,8 @@
   "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-yoneticisi-lider-camgoz-turkiyeye-getiriliyor-967150.html",
   "https://www.trthaber.com/haber/turkiye/ardahanin-gole-ilcesi-eksi-312-dereceyle-turkiyenin-en-soguk-yeri-oldu-967159.html",
   "https://www.trthaber.com/haber/gundem/mhpde-kurultay-tarihi-belli-oldu-967162.html",
-  "https://www.trthaber.com/haber/turkiye/23-yildir-aranan-cinayet-ve-yagma-zanlisi-sanliurfada-yakalandi-967167.html"
+  "https://www.trthaber.com/haber/turkiye/23-yildir-aranan-cinayet-ve-yagma-zanlisi-sanliurfada-yakalandi-967167.html",
+  "https://www.trthaber.com/haber/gundem/70-ilde-dev-yasa-disi-bahis-ve-kumar-operasyonu-781-supheli-tutuklandi-967171.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -703,6 +704,14 @@
    "prog": 1,
    "tempo": 101,
    "tohum": 138723673
+  },
+  {
+   "ad": "yaylı",
+   "gam": "harmonik",
+   "ton": 3,
+   "prog": 0,
+   "tempo": 85,
+   "tohum": 554833869
   }
  ]
 }
