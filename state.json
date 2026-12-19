@@ -96,7 +96,8 @@
   "https://www.trthaber.com/haber/gundem/bakan-fidan-balkan-ulkelerinde-gorevli-buyukelcilerle-gorustu-967181.html",
   "https://www.trthaber.com/haber/turkiye/hakkaride-43-kilogram-uyusturucu-ele-gecirildi-967184.html",
   "https://www.trthaber.com/haber/turkiye/vanda-bir-depoda-yangin-967191.html",
-  "https://www.trthaber.com/haber/turkiye/tarim-iscilerini-tasiyan-minibus-devrildi-1-olu-967195.html"
+  "https://www.trthaber.com/haber/turkiye/tarim-iscilerini-tasiyan-minibus-devrildi-1-olu-967195.html",
+  "https://www.trthaber.com/haber/turkiye/domuz-saldirisinda-yaralanan-kisi-mahsur-kaldigi-yerden-kurtarildi-967194.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -775,6 +776,14 @@
    "prog": 3,
    "tempo": 98,
    "tohum": 414576553
+  },
+  {
+   "ad": "elektronik",
+   "gam": "dorian",
+   "ton": 7,
+   "prog": 1,
+   "tempo": 122,
+   "tohum": 780111019
   }
  ]
 }
