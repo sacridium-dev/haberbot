@@ -82,7 +82,8 @@
   "https://www.trthaber.com/haber/gundem/bakan-fidan-turkiye-olarak-yapici-ve-oncu-rolumuzu-kararlilikla-surdurecegiz-967125.html",
   "https://www.trthaber.com/haber/gundem/bakan-gulerden-s-400-aciklamasi-baska-ihtiyaclarla-degistirmek-istiyoruz-967124.html",
   "https://www.trthaber.com/haber/gundem/bakan-fidan-bolgesel-krizler-birbirini-tetikliyor-967130.html",
-  "https://www.trthaber.com/haber/turkiye/huzur-istanbul-uygulamasinda-1160-kisi-yakalandi-967131.html"
+  "https://www.trthaber.com/haber/turkiye/huzur-istanbul-uygulamasinda-1160-kisi-yakalandi-967131.html",
+  "https://www.trthaber.com/haber/turkiye/istanbulda-temel-kazisi-sirasinda-hasar-goren-bina-tahliye-edildi-967137.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -649,6 +650,14 @@
    "prog": 5,
    "tempo": 112,
    "tohum": 556151784
+  },
+  {
+   "ad": "yaylı",
+   "gam": "majör",
+   "ton": 9,
+   "prog": 4,
+   "tempo": 77,
+   "tohum": 755556055
   }
  ]
 }
