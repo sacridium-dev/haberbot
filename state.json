@@ -94,7 +94,8 @@
   "https://www.trthaber.com/haber/turkiye/bagcilarda-3-katli-binanin-catisinda-yangin-cikti-967176.html",
   "https://www.trthaber.com/haber/turkiye/yikanmak-uzere-firmaya-gonderilen-halinin-icinden-altin-cikti-967180.html",
   "https://www.trthaber.com/haber/gundem/bakan-fidan-balkan-ulkelerinde-gorevli-buyukelcilerle-gorustu-967181.html",
-  "https://www.trthaber.com/haber/turkiye/hakkaride-43-kilogram-uyusturucu-ele-gecirildi-967184.html"
+  "https://www.trthaber.com/haber/turkiye/hakkaride-43-kilogram-uyusturucu-ele-gecirildi-967184.html",
+  "https://www.trthaber.com/haber/turkiye/vanda-bir-depoda-yangin-967191.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -757,6 +758,14 @@
    "prog": 2,
    "tempo": 73,
    "tohum": 437918464
+  },
+  {
+   "ad": "zil",
+   "gam": "dorian",
+   "ton": 3,
+   "prog": 4,
+   "tempo": 81,
+   "tohum": 675944808
   }
  ]
 }
