@@ -97,7 +97,8 @@
   "https://www.trthaber.com/haber/turkiye/hakkaride-43-kilogram-uyusturucu-ele-gecirildi-967184.html",
   "https://www.trthaber.com/haber/turkiye/vanda-bir-depoda-yangin-967191.html",
   "https://www.trthaber.com/haber/turkiye/tarim-iscilerini-tasiyan-minibus-devrildi-1-olu-967195.html",
-  "https://www.trthaber.com/haber/turkiye/domuz-saldirisinda-yaralanan-kisi-mahsur-kaldigi-yerden-kurtarildi-967194.html"
+  "https://www.trthaber.com/haber/turkiye/domuz-saldirisinda-yaralanan-kisi-mahsur-kaldigi-yerden-kurtarildi-967194.html",
+  "https://www.trthaber.com/haber/turkiye/akdenizde-4-buyuklugunde-deprem-967200.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -784,6 +785,14 @@
    "prog": 1,
    "tempo": 122,
    "tohum": 780111019
+  },
+  {
+   "ad": "piyano",
+   "gam": "majör",
+   "ton": 0,
+   "prog": 2,
+   "tempo": 65,
+   "tohum": 961318030
   }
  ]
 }
