@@ -84,7 +84,8 @@
   "https://www.trthaber.com/haber/gundem/bakan-fidan-bolgesel-krizler-birbirini-tetikliyor-967130.html",
   "https://www.trthaber.com/haber/turkiye/huzur-istanbul-uygulamasinda-1160-kisi-yakalandi-967131.html",
   "https://www.trthaber.com/haber/turkiye/istanbulda-temel-kazisi-sirasinda-hasar-goren-bina-tahliye-edildi-967137.html",
-  "https://www.trthaber.com/haber/turkiye/sigorta-sirketinin-odemedigi-manevi-tazminati-hakem-heyeti-karariyla-aldi-967141.html"
+  "https://www.trthaber.com/haber/turkiye/sigorta-sirketinin-odemedigi-manevi-tazminati-hakem-heyeti-karariyla-aldi-967141.html",
+  "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-yoneticisi-lider-camgoz-turkiyeye-getiriliyor-967150.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -667,6 +668,14 @@
    "prog": 0,
    "tempo": 99,
    "tohum": 86292191
+  },
+  {
+   "ad": "elektronik",
+   "gam": "minör",
+   "ton": 10,
+   "prog": 2,
+   "tempo": 122,
+   "tohum": 998027730
   }
  ]
 }
