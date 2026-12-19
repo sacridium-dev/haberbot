@@ -98,7 +98,8 @@
   "https://www.trthaber.com/haber/turkiye/vanda-bir-depoda-yangin-967191.html",
   "https://www.trthaber.com/haber/turkiye/tarim-iscilerini-tasiyan-minibus-devrildi-1-olu-967195.html",
   "https://www.trthaber.com/haber/turkiye/domuz-saldirisinda-yaralanan-kisi-mahsur-kaldigi-yerden-kurtarildi-967194.html",
-  "https://www.trthaber.com/haber/turkiye/akdenizde-4-buyuklugunde-deprem-967200.html"
+  "https://www.trthaber.com/haber/turkiye/akdenizde-4-buyuklugunde-deprem-967200.html",
+  "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -793,6 +794,14 @@
    "prog": 2,
    "tempo": 65,
    "tohum": 961318030
+  },
+  {
+   "ad": "nabız",
+   "gam": "dorian",
+   "ton": 8,
+   "prog": 2,
+   "tempo": 107,
+   "tohum": 349931054
   }
  ]
 }
