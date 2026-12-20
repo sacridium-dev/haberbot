@@ -112,7 +112,8 @@
   "https://www.trthaber.com/haber/turkiye/ari-sokmasi-can-aldi-967243.html",
   "https://www.trthaber.com/haber/turkiye/malatya-ikizcede-368-deprem-konutunun-teslimine-yarin-baslanacak-967245.html",
   "https://www.trthaber.com/haber/turkiye/rahatsizlanarak-sehit-olan-askerimiz-kocaelide-topraga-verildi-967246.html",
-  "https://www.trthaber.com/haber/gundem/icisleri-bakanliginda-11-ayin-asayis-verileri-degerlendirildi-967253.html"
+  "https://www.trthaber.com/haber/gundem/icisleri-bakanliginda-11-ayin-asayis-verileri-degerlendirildi-967253.html",
+  "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-egitime-2-gun-ara-verildi-967252.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -919,6 +920,14 @@
    "prog": 4,
    "tempo": 84,
    "tohum": 673259196
+  },
+  {
+   "ad": "piyano",
+   "gam": "minör",
+   "ton": 1,
+   "prog": 3,
+   "tempo": 71,
+   "tohum": 324763229
   }
  ]
 }
