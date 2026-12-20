@@ -103,7 +103,8 @@
   "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-yoneticisi-lider-camgoz-turkiyeye-getirildi-967197.html",
   "https://www.trthaber.com/haber/gundem/vanda-gorevi-basinda-rahatsizlanan-asker-sehit-oldu-967206.html",
   "https://www.trthaber.com/haber/turkiye/kahramanmarasta-ev-yangini-anne-ile-2-kizi-yasamini-yitirdi-967207.html",
-  "https://www.trthaber.com/haber/turkiye/vanda-57lik-depremin-ardindan-205-artci-sarsinti-oldu-967213.html"
+  "https://www.trthaber.com/haber/turkiye/vanda-57lik-depremin-ardindan-205-artci-sarsinti-oldu-967213.html",
+  "https://www.trthaber.com/haber/gundem/4-ulkenin-kirmizi-bultenle-aradigi-5-supheli-istanbulda-yakalandi-967219.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -838,6 +839,14 @@
    "prog": 2,
    "tempo": 64,
    "tohum": 127017841
+  },
+  {
+   "ad": "nabız",
+   "gam": "minör",
+   "ton": 7,
+   "prog": 5,
+   "tempo": 95,
+   "tohum": 650530373
   }
  ]
 }
