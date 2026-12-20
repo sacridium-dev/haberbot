@@ -110,7 +110,8 @@
   "https://www.trthaber.com/haber/turkiye/kasim-ayinin-en-soguk-ve-en-sicak-illeri-belli-oldu-967235.html",
   "https://www.trthaber.com/haber/turkiye/ankara-eskisehir-yht-hattina-ekolojik-kopru-967238.html",
   "https://www.trthaber.com/haber/turkiye/ari-sokmasi-can-aldi-967243.html",
-  "https://www.trthaber.com/haber/turkiye/malatya-ikizcede-368-deprem-konutunun-teslimine-yarin-baslanacak-967245.html"
+  "https://www.trthaber.com/haber/turkiye/malatya-ikizcede-368-deprem-konutunun-teslimine-yarin-baslanacak-967245.html",
+  "https://www.trthaber.com/haber/turkiye/rahatsizlanarak-sehit-olan-askerimiz-kocaelide-topraga-verildi-967246.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -901,6 +902,14 @@
    "prog": 5,
    "tempo": 122,
    "tohum": 512916796
+  },
+  {
+   "ad": "gerilim",
+   "gam": "minör",
+   "ton": 6,
+   "prog": 1,
+   "tempo": 95,
+   "tohum": 641850129
   }
  ]
 }
