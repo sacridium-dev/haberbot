@@ -113,7 +113,8 @@
   "https://www.trthaber.com/haber/turkiye/malatya-ikizcede-368-deprem-konutunun-teslimine-yarin-baslanacak-967245.html",
   "https://www.trthaber.com/haber/turkiye/rahatsizlanarak-sehit-olan-askerimiz-kocaelide-topraga-verildi-967246.html",
   "https://www.trthaber.com/haber/gundem/icisleri-bakanliginda-11-ayin-asayis-verileri-degerlendirildi-967253.html",
-  "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-egitime-2-gun-ara-verildi-967252.html"
+  "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-egitime-2-gun-ara-verildi-967252.html",
+  "https://www.trthaber.com/haber/gundem/bakan-memisoglu-bugune-kadar-2-bin-773-projeye-3-milyar-477-milyon-lira-ar-ge-destegi-sagladik-967255.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -928,6 +929,14 @@
    "prog": 3,
    "tempo": 71,
    "tohum": 324763229
+  },
+  {
+   "ad": "nabız",
+   "gam": "majör",
+   "ton": 3,
+   "prog": 1,
+   "tempo": 100,
+   "tohum": 344093239
   }
  ]
 }
