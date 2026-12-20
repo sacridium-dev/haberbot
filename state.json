@@ -108,7 +108,8 @@
   "https://www.trthaber.com/haber/turkiye/cihannuma-kasri-yaklasik-15-asir-sonra-yeniden-edirne-siluetinde-967225.html",
   "https://www.trthaber.com/haber/turkiye/karda-piknik-yapmaya-giden-grup-mahsur-kaldi-967231.html",
   "https://www.trthaber.com/haber/turkiye/kasim-ayinin-en-soguk-ve-en-sicak-illeri-belli-oldu-967235.html",
-  "https://www.trthaber.com/haber/turkiye/ankara-eskisehir-yht-hattina-ekolojik-kopru-967238.html"
+  "https://www.trthaber.com/haber/turkiye/ankara-eskisehir-yht-hattina-ekolojik-kopru-967238.html",
+  "https://www.trthaber.com/haber/turkiye/ari-sokmasi-can-aldi-967243.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -883,6 +884,14 @@
    "prog": 1,
    "tempo": 85,
    "tohum": 450349186
+  },
+  {
+   "ad": "nabız",
+   "gam": "minör",
+   "ton": 4,
+   "prog": 2,
+   "tempo": 93,
+   "tohum": 345380082
   }
  ]
 }
