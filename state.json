@@ -101,7 +101,8 @@
   "https://www.trthaber.com/haber/turkiye/akdenizde-4-buyuklugunde-deprem-967200.html",
   "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
   "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-yoneticisi-lider-camgoz-turkiyeye-getirildi-967197.html",
-  "https://www.trthaber.com/haber/gundem/vanda-gorevi-basinda-rahatsizlanan-asker-sehit-oldu-967206.html"
+  "https://www.trthaber.com/haber/gundem/vanda-gorevi-basinda-rahatsizlanan-asker-sehit-oldu-967206.html",
+  "https://www.trthaber.com/haber/turkiye/kahramanmarasta-ev-yangini-anne-ile-2-kizi-yasamini-yitirdi-967207.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -820,6 +821,14 @@
    "prog": 4,
    "tempo": 99,
    "tohum": 127328246
+  },
+  {
+   "ad": "zil",
+   "gam": "dorian",
+   "ton": 1,
+   "prog": 3,
+   "tempo": 75,
+   "tohum": 575471763
   }
  ]
 }
