@@ -106,7 +106,8 @@
   "https://www.trthaber.com/haber/turkiye/vanda-57lik-depremin-ardindan-205-artci-sarsinti-oldu-967213.html",
   "https://www.trthaber.com/haber/gundem/4-ulkenin-kirmizi-bultenle-aradigi-5-supheli-istanbulda-yakalandi-967219.html",
   "https://www.trthaber.com/haber/turkiye/cihannuma-kasri-yaklasik-15-asir-sonra-yeniden-edirne-siluetinde-967225.html",
-  "https://www.trthaber.com/haber/turkiye/karda-piknik-yapmaya-giden-grup-mahsur-kaldi-967231.html"
+  "https://www.trthaber.com/haber/turkiye/karda-piknik-yapmaya-giden-grup-mahsur-kaldi-967231.html",
+  "https://www.trthaber.com/haber/turkiye/kasim-ayinin-en-soguk-ve-en-sicak-illeri-belli-oldu-967235.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -865,6 +866,14 @@
    "prog": 1,
    "tempo": 85,
    "tohum": 226526430
+  },
+  {
+   "ad": "zil",
+   "gam": "dorian",
+   "ton": 10,
+   "prog": 0,
+   "tempo": 77,
+   "tohum": 885195998
   }
  ]
 }
