@@ -109,7 +109,8 @@
   "https://www.trthaber.com/haber/turkiye/karda-piknik-yapmaya-giden-grup-mahsur-kaldi-967231.html",
   "https://www.trthaber.com/haber/turkiye/kasim-ayinin-en-soguk-ve-en-sicak-illeri-belli-oldu-967235.html",
   "https://www.trthaber.com/haber/turkiye/ankara-eskisehir-yht-hattina-ekolojik-kopru-967238.html",
-  "https://www.trthaber.com/haber/turkiye/ari-sokmasi-can-aldi-967243.html"
+  "https://www.trthaber.com/haber/turkiye/ari-sokmasi-can-aldi-967243.html",
+  "https://www.trthaber.com/haber/turkiye/malatya-ikizcede-368-deprem-konutunun-teslimine-yarin-baslanacak-967245.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -892,6 +893,14 @@
    "prog": 2,
    "tempo": 93,
    "tohum": 345380082
+  },
+  {
+   "ad": "elektronik",
+   "gam": "minör",
+   "ton": 9,
+   "prog": 5,
+   "tempo": 122,
+   "tohum": 512916796
   }
  ]
 }
