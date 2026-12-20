@@ -115,7 +115,8 @@
   "https://www.trthaber.com/haber/gundem/icisleri-bakanliginda-11-ayin-asayis-verileri-degerlendirildi-967253.html",
   "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-egitime-2-gun-ara-verildi-967252.html",
   "https://www.trthaber.com/haber/gundem/bakan-memisoglu-bugune-kadar-2-bin-773-projeye-3-milyar-477-milyon-lira-ar-ge-destegi-sagladik-967255.html",
-  "https://www.trthaber.com/haber/turkiye/vanda-depremin-ardindan-248-artci-sarsinti-kaydedildi-967259.html"
+  "https://www.trthaber.com/haber/turkiye/vanda-depremin-ardindan-248-artci-sarsinti-kaydedildi-967259.html",
+  "https://www.trthaber.com/haber/gundem/bakan-fidan-17-buyukelciler-konferansi-kapsaminda-bolgesel-ve-tematik-oturumlara-katildi-967260.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -946,6 +947,14 @@
    "prog": 1,
    "tempo": 85,
    "tohum": 533139265
+  },
+  {
+   "ad": "gerilim",
+   "gam": "minör",
+   "ton": 0,
+   "prog": 1,
+   "tempo": 100,
+   "tohum": 668660460
   }
  ]
 }
