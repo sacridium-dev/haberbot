@@ -133,7 +133,8 @@
   "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-kabinesi-toplandi-967355.html",
   "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-hafta-sonuna-kadar-tatil-edildi-967359.html",
   "https://www.trthaber.com/haber/gundem/iletisim-baskanliginin-egitim-programi-9-bin-700u-askin-kamu-calisanina-ulasti-967361.html",
-  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967360.html"
+  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967360.html",
+  "https://www.trthaber.com/haber/gundem/afganistana-26-iyilik-treni-ile-801-ton-yardim-gonderilecek-967370.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1108,6 +1109,14 @@
    "prog": 4,
    "tempo": 72,
    "tohum": 377641561
+  },
+  {
+   "ad": "nabız",
+   "gam": "minör",
+   "ton": 0,
+   "prog": 4,
+   "tempo": 100,
+   "tohum": 524364577
   }
  ]
 }
