@@ -138,7 +138,8 @@
   "https://www.trthaber.com/haber/turkiye/yasa-disi-bahis-sorusturmasinda-tff-yonetim-kurulu-uyesine-tutuklama-talebi-967372.html",
   "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-1234-sayfalik-mutalaa-967375.html",
   "https://www.trthaber.com/haber/turkiye/cukurova-belediyesine-yolsuzluk-sorusturmasinda-2-tutuklama-967377.html",
-  "https://www.trthaber.com/haber/turkiye/istanbulda-park-halindeki-hafif-ticari-aracta-patlama-967384.html"
+  "https://www.trthaber.com/haber/turkiye/istanbulda-park-halindeki-hafif-ticari-aracta-patlama-967384.html",
+  "https://www.trthaber.com/haber/gundem/hakemler-dosyasi-sorusturmasinda-2-kisi-tutuklandi-967382.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1153,6 +1154,14 @@
    "prog": 1,
    "tempo": 64,
    "tohum": 565634186
+  },
+  {
+   "ad": "gerilim",
+   "gam": "harmonik",
+   "ton": 1,
+   "prog": 1,
+   "tempo": 91,
+   "tohum": 561070587
   }
  ]
 }
