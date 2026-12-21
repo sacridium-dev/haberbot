@@ -120,7 +120,8 @@
   "https://www.trthaber.com/haber/gundem/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-967261.html",
   "https://www.trthaber.com/haber/turkiye/gurbulak-gumruk-kapisinda-214-kilo-uyusturucu-ele-gecirildi-967258.html",
   "https://www.trthaber.com/haber/turkiye/burdurda-dagda-mahsur-kalan-3-genc-kurtarildi-967257.html",
-  "https://www.trthaber.com/haber/turkiye/denizlide-iki-otomobil-carpisti-2-olu-5-yarali-967266.html"
+  "https://www.trthaber.com/haber/turkiye/denizlide-iki-otomobil-carpisti-2-olu-5-yarali-967266.html",
+  "https://www.trthaber.com/haber/gundem/bestepede-yilin-son-kabine-toplantisi-967269.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -991,6 +992,14 @@
    "prog": 5,
    "tempo": 90,
    "tohum": 412361345
+  },
+  {
+   "ad": "gerilim",
+   "gam": "minör",
+   "ton": 2,
+   "prog": 0,
+   "tempo": 99,
+   "tohum": 574956330
   }
  ]
 }
