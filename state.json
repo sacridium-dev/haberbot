@@ -132,7 +132,8 @@
   "https://www.trthaber.com/haber/turkiye/vanda-54-buyuklugunde-deprem-967348.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-kabinesi-toplandi-967355.html",
   "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-hafta-sonuna-kadar-tatil-edildi-967359.html",
-  "https://www.trthaber.com/haber/gundem/iletisim-baskanliginin-egitim-programi-9-bin-700u-askin-kamu-calisanina-ulasti-967361.html"
+  "https://www.trthaber.com/haber/gundem/iletisim-baskanliginin-egitim-programi-9-bin-700u-askin-kamu-calisanina-ulasti-967361.html",
+  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967360.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1099,6 +1100,14 @@
    "prog": 5,
    "tempo": 83,
    "tohum": 798949376
+  },
+  {
+   "ad": "piyano",
+   "gam": "majör",
+   "ton": 1,
+   "prog": 4,
+   "tempo": 72,
+   "tohum": 377641561
   }
  ]
 }
