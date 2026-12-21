@@ -128,7 +128,8 @@
   "https://www.trthaber.com/haber/gundem/1-ocakta-galata-koprusunde-tarihi-bulusma-967316.html",
   "https://www.trthaber.com/haber/turkiye/turkiye-ekim-ve-kasimda-son-37-yilin-en-yuksek-yagisini-aldi-967327.html",
   "https://www.trthaber.com/haber/turkiye/futbolda-bahis-sorusturmasi-tahir-ediz-kiray-adliyede-967332.html",
-  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967336.html"
+  "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967336.html",
+  "https://www.trthaber.com/haber/turkiye/vanda-54-buyuklugunde-deprem-967348.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1063,6 +1064,14 @@
    "prog": 1,
    "tempo": 67,
    "tohum": 968502306
+  },
+  {
+   "ad": "nabız",
+   "gam": "harmonik",
+   "ton": 3,
+   "prog": 5,
+   "tempo": 105,
+   "tohum": 9357704
   }
  ]
 }
