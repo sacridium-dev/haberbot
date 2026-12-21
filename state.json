@@ -126,7 +126,8 @@
   "https://www.trthaber.com/haber/gundem/butce-maratonunun-ardindan-tbmmde-yogun-gundem-967272.html",
   "https://www.trthaber.com/haber/turkiye/igdirda-yolcu-otobusu-devrildi-7-yarali-967294.html",
   "https://www.trthaber.com/haber/gundem/1-ocakta-galata-koprusunde-tarihi-bulusma-967316.html",
-  "https://www.trthaber.com/haber/turkiye/turkiye-ekim-ve-kasimda-son-37-yilin-en-yuksek-yagisini-aldi-967327.html"
+  "https://www.trthaber.com/haber/turkiye/turkiye-ekim-ve-kasimda-son-37-yilin-en-yuksek-yagisini-aldi-967327.html",
+  "https://www.trthaber.com/haber/turkiye/futbolda-bahis-sorusturmasi-tahir-ediz-kiray-adliyede-967332.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1045,6 +1046,14 @@
    "prog": 3,
    "tempo": 125,
    "tohum": 973205614
+  },
+  {
+   "ad": "gerilim",
+   "gam": "harmonik",
+   "ton": 0,
+   "prog": 0,
+   "tempo": 98,
+   "tohum": 727624221
   }
  ]
 }
