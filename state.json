@@ -122,7 +122,8 @@
   "https://www.trthaber.com/haber/turkiye/burdurda-dagda-mahsur-kalan-3-genc-kurtarildi-967257.html",
   "https://www.trthaber.com/haber/turkiye/denizlide-iki-otomobil-carpisti-2-olu-5-yarali-967266.html",
   "https://www.trthaber.com/haber/gundem/bestepede-yilin-son-kabine-toplantisi-967269.html",
-  "https://www.trthaber.com/haber/turkiye/yurt-genelinde-sicakliklar-mevsim-normallerinin-uzerinde-seyredecek-967274.html"
+  "https://www.trthaber.com/haber/turkiye/yurt-genelinde-sicakliklar-mevsim-normallerinin-uzerinde-seyredecek-967274.html",
+  "https://www.trthaber.com/haber/gundem/butce-maratonunun-ardindan-tbmmde-yogun-gundem-967272.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1009,6 +1010,14 @@
    "prog": 3,
    "tempo": 73,
    "tohum": 854948014
+  },
+  {
+   "ad": "zil",
+   "gam": "dorian",
+   "ton": 7,
+   "prog": 0,
+   "tempo": 88,
+   "tohum": 420903395
   }
  ]
 }
