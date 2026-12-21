@@ -124,7 +124,8 @@
   "https://www.trthaber.com/haber/gundem/bestepede-yilin-son-kabine-toplantisi-967269.html",
   "https://www.trthaber.com/haber/turkiye/yurt-genelinde-sicakliklar-mevsim-normallerinin-uzerinde-seyredecek-967274.html",
   "https://www.trthaber.com/haber/gundem/butce-maratonunun-ardindan-tbmmde-yogun-gundem-967272.html",
-  "https://www.trthaber.com/haber/turkiye/igdirda-yolcu-otobusu-devrildi-7-yarali-967294.html"
+  "https://www.trthaber.com/haber/turkiye/igdirda-yolcu-otobusu-devrildi-7-yarali-967294.html",
+  "https://www.trthaber.com/haber/gundem/1-ocakta-galata-koprusunde-tarihi-bulusma-967316.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1027,6 +1028,14 @@
    "prog": 5,
    "tempo": 101,
    "tohum": 352245049
+  },
+  {
+   "ad": "yaylı",
+   "gam": "majör",
+   "ton": 5,
+   "prog": 5,
+   "tempo": 85,
+   "tohum": 384971403
   }
  ]
 }
