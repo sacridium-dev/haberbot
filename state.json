@@ -134,7 +134,8 @@
   "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-hafta-sonuna-kadar-tatil-edildi-967359.html",
   "https://www.trthaber.com/haber/gundem/iletisim-baskanliginin-egitim-programi-9-bin-700u-askin-kamu-calisanina-ulasti-967361.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967360.html",
-  "https://www.trthaber.com/haber/gundem/afganistana-26-iyilik-treni-ile-801-ton-yardim-gonderilecek-967370.html"
+  "https://www.trthaber.com/haber/gundem/afganistana-26-iyilik-treni-ile-801-ton-yardim-gonderilecek-967370.html",
+  "https://www.trthaber.com/haber/turkiye/yasa-disi-bahis-sorusturmasinda-tff-yonetim-kurulu-uyesine-tutuklama-talebi-967372.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1117,6 +1118,14 @@
    "prog": 4,
    "tempo": 100,
    "tohum": 524364577
+  },
+  {
+   "ad": "yaylı",
+   "gam": "harmonik",
+   "ton": 11,
+   "prog": 2,
+   "tempo": 80,
+   "tohum": 525149494
   }
  ]
 }
