@@ -135,7 +135,8 @@
   "https://www.trthaber.com/haber/gundem/iletisim-baskanliginin-egitim-programi-9-bin-700u-askin-kamu-calisanina-ulasti-967361.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967360.html",
   "https://www.trthaber.com/haber/gundem/afganistana-26-iyilik-treni-ile-801-ton-yardim-gonderilecek-967370.html",
-  "https://www.trthaber.com/haber/turkiye/yasa-disi-bahis-sorusturmasinda-tff-yonetim-kurulu-uyesine-tutuklama-talebi-967372.html"
+  "https://www.trthaber.com/haber/turkiye/yasa-disi-bahis-sorusturmasinda-tff-yonetim-kurulu-uyesine-tutuklama-talebi-967372.html",
+  "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-1234-sayfalik-mutalaa-967375.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1126,6 +1127,14 @@
    "prog": 2,
    "tempo": 80,
    "tohum": 525149494
+  },
+  {
+   "ad": "elektronik",
+   "gam": "dorian",
+   "ton": 10,
+   "prog": 3,
+   "tempo": 129,
+   "tohum": 94739995
   }
  ]
 }
