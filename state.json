@@ -123,7 +123,8 @@
   "https://www.trthaber.com/haber/turkiye/denizlide-iki-otomobil-carpisti-2-olu-5-yarali-967266.html",
   "https://www.trthaber.com/haber/gundem/bestepede-yilin-son-kabine-toplantisi-967269.html",
   "https://www.trthaber.com/haber/turkiye/yurt-genelinde-sicakliklar-mevsim-normallerinin-uzerinde-seyredecek-967274.html",
-  "https://www.trthaber.com/haber/gundem/butce-maratonunun-ardindan-tbmmde-yogun-gundem-967272.html"
+  "https://www.trthaber.com/haber/gundem/butce-maratonunun-ardindan-tbmmde-yogun-gundem-967272.html",
+  "https://www.trthaber.com/haber/turkiye/igdirda-yolcu-otobusu-devrildi-7-yarali-967294.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1018,6 +1019,14 @@
    "prog": 0,
    "tempo": 88,
    "tohum": 420903395
+  },
+  {
+   "ad": "nabız",
+   "gam": "majör",
+   "ton": 10,
+   "prog": 5,
+   "tempo": 101,
+   "tohum": 352245049
   }
  ]
 }
