@@ -130,7 +130,8 @@
   "https://www.trthaber.com/haber/turkiye/futbolda-bahis-sorusturmasi-tahir-ediz-kiray-adliyede-967332.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967336.html",
   "https://www.trthaber.com/haber/turkiye/vanda-54-buyuklugunde-deprem-967348.html",
-  "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-kabinesi-toplandi-967355.html"
+  "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-kabinesi-toplandi-967355.html",
+  "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-hafta-sonuna-kadar-tatil-edildi-967359.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1081,6 +1082,14 @@
    "prog": 5,
    "tempo": 79,
    "tohum": 388720381
+  },
+  {
+   "ad": "elektronik",
+   "gam": "dorian",
+   "ton": 8,
+   "prog": 2,
+   "tempo": 125,
+   "tohum": 131775992
   }
  ]
 }
