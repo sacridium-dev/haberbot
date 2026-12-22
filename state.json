@@ -156,7 +156,8 @@
   "https://www.trthaber.com/haber/turkiye/kazada-parmaklarini-kaybeden-gence-ayagindan-parmak-nakli-yapildi-967519.html",
   "https://www.trthaber.com/haber/turkiye/kayan-kamyonunu-durdurmak-isteyen-sofor-yasamini-yitirdi-967520.html",
   "https://www.trthaber.com/haber/gundem/turizm-ve-sinemaya-iliskin-duzenlemeleri-de-iceren-kanun-teklifi-komisyondan-gecti-967526.html",
-  "https://www.trthaber.com/haber/turkiye/26nci-iyilik-treni-afganistana-hareket-etti-967537.html"
+  "https://www.trthaber.com/haber/turkiye/26nci-iyilik-treni-afganistana-hareket-etti-967537.html",
+  "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-kultur-sanat-buyuk-odulleri-sahiplerini-buldu-967541.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1315,6 +1316,14 @@
    "prog": 1,
    "tempo": 119,
    "tohum": 214757932
+  },
+  {
+   "ad": "piyano",
+   "gam": "majör",
+   "ton": 11,
+   "prog": 0,
+   "tempo": 71,
+   "tohum": 568201317
   }
  ]
 }
