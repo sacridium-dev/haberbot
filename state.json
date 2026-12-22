@@ -147,7 +147,8 @@
   "https://www.trthaber.com/haber/gundem/bakan-goktas-psikososyal-destek-ekiplerimizle-sahada-vatandaslarimizin-ve-ailelerimizin-yanindayiz-967421.html",
   "https://www.trthaber.com/haber/turkiye/ankarada-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi-967442.html",
   "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-uc-asamali-hedef-degerlendirmesi-967464.html",
-  "https://www.trthaber.com/haber/gundem/msb-dondurucu-soguga-karsi-yureklerindeki-vatan-sevgisiyle-yuruyen-kahramanlarimizi-unutmadik-unutmayacagiz-967474.html"
+  "https://www.trthaber.com/haber/gundem/msb-dondurucu-soguga-karsi-yureklerindeki-vatan-sevgisiyle-yuruyen-kahramanlarimizi-unutmadik-unutmayacagiz-967474.html",
+  "https://www.trthaber.com/haber/gundem/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-967478.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1234,6 +1235,14 @@
    "prog": 1,
    "tempo": 101,
    "tohum": 64169161
+  },
+  {
+   "ad": "zil",
+   "gam": "dorian",
+   "ton": 3,
+   "prog": 2,
+   "tempo": 75,
+   "tohum": 607552977
   }
  ]
 }
