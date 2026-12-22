@@ -153,7 +153,8 @@
   "https://www.trthaber.com/haber/turkiye/vandaki-depremlerde-46-evde-agir-hasar-tespit-edildi-967503.html",
   "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-eski-kktc-basbakani-usteli-kabul-etti-967509.html",
   "https://www.trthaber.com/haber/gundem/ak-parti-genel-sekreteri-inan-belediye-baskanlariniz-sizin-zoraki-baskilarinizdan-biktigi-icin-sizden-ayriliyor-967510.html",
-  "https://www.trthaber.com/haber/turkiye/kazada-parmaklarini-kaybeden-gence-ayagindan-parmak-nakli-yapildi-967519.html"
+  "https://www.trthaber.com/haber/turkiye/kazada-parmaklarini-kaybeden-gence-ayagindan-parmak-nakli-yapildi-967519.html",
+  "https://www.trthaber.com/haber/turkiye/kayan-kamyonunu-durdurmak-isteyen-sofor-yasamini-yitirdi-967520.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1288,6 +1289,14 @@
    "prog": 0,
    "tempo": 81,
    "tohum": 599222363
+  },
+  {
+   "ad": "yaylı",
+   "gam": "harmonik",
+   "ton": 3,
+   "prog": 3,
+   "tempo": 72,
+   "tohum": 109995345
   }
  ]
 }
