@@ -142,7 +142,8 @@
   "https://www.trthaber.com/haber/gundem/hakemler-dosyasi-sorusturmasinda-2-kisi-tutuklandi-967382.html",
   "https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-1-kisi-hayatini-kaybetti-967381.html",
   "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-bina-tahliye-edildi-967383.html",
-  "https://www.trthaber.com/haber/turkiye/yurdun-batisinda-yagis-etkili-olacak-967399.html"
+  "https://www.trthaber.com/haber/turkiye/yurdun-batisinda-yagis-etkili-olacak-967399.html",
+  "https://www.trthaber.com/haber/turkiye/ankarada-ilac-kacakciligi-operasyonu-3-supheli-hakkinda-adli-islem-baslatildi-967411.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1189,6 +1190,14 @@
    "prog": 1,
    "tempo": 87,
    "tohum": 730671030
+  },
+  {
+   "ad": "piyano",
+   "gam": "dorian",
+   "ton": 1,
+   "prog": 3,
+   "tempo": 77,
+   "tohum": 442389840
   }
  ]
 }
