@@ -149,7 +149,8 @@
   "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-uc-asamali-hedef-degerlendirmesi-967464.html",
   "https://www.trthaber.com/haber/gundem/msb-dondurucu-soguga-karsi-yureklerindeki-vatan-sevgisiyle-yuruyen-kahramanlarimizi-unutmadik-unutmayacagiz-967474.html",
   "https://www.trthaber.com/haber/gundem/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-967478.html",
-  "https://www.trthaber.com/haber/turkiye/gaziantepte-yangin-biri-bebek-3-kisi-can-verdi-967492.html"
+  "https://www.trthaber.com/haber/turkiye/gaziantepte-yangin-biri-bebek-3-kisi-can-verdi-967492.html",
+  "https://www.trthaber.com/haber/turkiye/vandaki-depremlerde-46-evde-agir-hasar-tespit-edildi-967503.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1252,6 +1253,14 @@
    "prog": 2,
    "tempo": 66,
    "tohum": 296933355
+  },
+  {
+   "ad": "gerilim",
+   "gam": "harmonik",
+   "ton": 2,
+   "prog": 0,
+   "tempo": 95,
+   "tohum": 482835762
   }
  ]
 }
