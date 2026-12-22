@@ -155,7 +155,8 @@
   "https://www.trthaber.com/haber/gundem/ak-parti-genel-sekreteri-inan-belediye-baskanlariniz-sizin-zoraki-baskilarinizdan-biktigi-icin-sizden-ayriliyor-967510.html",
   "https://www.trthaber.com/haber/turkiye/kazada-parmaklarini-kaybeden-gence-ayagindan-parmak-nakli-yapildi-967519.html",
   "https://www.trthaber.com/haber/turkiye/kayan-kamyonunu-durdurmak-isteyen-sofor-yasamini-yitirdi-967520.html",
-  "https://www.trthaber.com/haber/gundem/turizm-ve-sinemaya-iliskin-duzenlemeleri-de-iceren-kanun-teklifi-komisyondan-gecti-967526.html"
+  "https://www.trthaber.com/haber/gundem/turizm-ve-sinemaya-iliskin-duzenlemeleri-de-iceren-kanun-teklifi-komisyondan-gecti-967526.html",
+  "https://www.trthaber.com/haber/turkiye/26nci-iyilik-treni-afganistana-hareket-etti-967537.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1306,6 +1307,14 @@
    "prog": 1,
    "tempo": 99,
    "tohum": 875527528
+  },
+  {
+   "ad": "elektronik",
+   "gam": "minör",
+   "ton": 10,
+   "prog": 1,
+   "tempo": 119,
+   "tohum": 214757932
   }
  ]
 }
