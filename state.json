@@ -145,7 +145,8 @@
   "https://www.trthaber.com/haber/turkiye/yurdun-batisinda-yagis-etkili-olacak-967399.html",
   "https://www.trthaber.com/haber/turkiye/ankarada-ilac-kacakciligi-operasyonu-3-supheli-hakkinda-adli-islem-baslatildi-967411.html",
   "https://www.trthaber.com/haber/gundem/bakan-goktas-psikososyal-destek-ekiplerimizle-sahada-vatandaslarimizin-ve-ailelerimizin-yanindayiz-967421.html",
-  "https://www.trthaber.com/haber/turkiye/ankarada-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi-967442.html"
+  "https://www.trthaber.com/haber/turkiye/ankarada-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi-967442.html",
+  "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-uc-asamali-hedef-degerlendirmesi-967464.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1216,6 +1217,14 @@
    "prog": 2,
    "tempo": 80,
    "tohum": 66272934
+  },
+  {
+   "ad": "yaylı",
+   "gam": "majör",
+   "ton": 10,
+   "prog": 4,
+   "tempo": 90,
+   "tohum": 852819021
   }
  ]
 }
