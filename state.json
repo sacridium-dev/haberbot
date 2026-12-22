@@ -141,7 +141,8 @@
   "https://www.trthaber.com/haber/turkiye/istanbulda-park-halindeki-hafif-ticari-aracta-patlama-967384.html",
   "https://www.trthaber.com/haber/gundem/hakemler-dosyasi-sorusturmasinda-2-kisi-tutuklandi-967382.html",
   "https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-1-kisi-hayatini-kaybetti-967381.html",
-  "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-bina-tahliye-edildi-967383.html"
+  "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-bina-tahliye-edildi-967383.html",
+  "https://www.trthaber.com/haber/turkiye/yurdun-batisinda-yagis-etkili-olacak-967399.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1180,6 +1181,14 @@
    "prog": 0,
    "tempo": 78,
    "tohum": 828744585
+  },
+  {
+   "ad": "zil",
+   "gam": "majör",
+   "ton": 6,
+   "prog": 1,
+   "tempo": 87,
+   "tohum": 730671030
   }
  ]
 }
