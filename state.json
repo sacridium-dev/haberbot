@@ -161,7 +161,8 @@
   "https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html",
   "https://www.trthaber.com/haber/gundem/yok-uyeliklerine-4-yeni-isim-secildi-967545.html",
   "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-sudanda-hayatini-kaybedenler-icin-taziye-mesaji-967557.html",
-  "https://www.trthaber.com/haber/turkiye/istanbulda-ramazana-ozel-indirim-kampanyalari-duzenlenecek-967626.html"
+  "https://www.trthaber.com/haber/turkiye/istanbulda-ramazana-ozel-indirim-kampanyalari-duzenlenecek-967626.html",
+  "https://www.trthaber.com/haber/turkiye/afad-van-muradiyeye-205-yasam-konteyneri-sevk-edildi-967680.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1360,6 +1361,14 @@
    "prog": 2,
    "tempo": 127,
    "tohum": 259751940
+  },
+  {
+   "ad": "gerilim",
+   "gam": "harmonik",
+   "ton": 10,
+   "prog": 0,
+   "tempo": 98,
+   "tohum": 403966206
   }
  ]
 }
