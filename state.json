@@ -164,7 +164,8 @@
   "https://www.trthaber.com/haber/turkiye/istanbulda-ramazana-ozel-indirim-kampanyalari-duzenlenecek-967626.html",
   "https://www.trthaber.com/haber/turkiye/afad-van-muradiyeye-205-yasam-konteyneri-sevk-edildi-967680.html",
   "https://www.trthaber.com/haber/gundem/turkiyeden-peruya-taziye-mesaji-967685.html",
-  "https://www.trthaber.com/haber/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede-967713.html"
+  "https://www.trthaber.com/haber/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede-967713.html",
+  "https://www.trthaber.com/haber/turkiye/kerem-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi-967779.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1387,6 +1388,14 @@
    "prog": 5,
    "tempo": 67,
    "tohum": 206294503
+  },
+  {
+   "ad": "nabız",
+   "gam": "harmonik",
+   "ton": 8,
+   "prog": 0,
+   "tempo": 110,
+   "tohum": 15440281
   }
  ]
 }
