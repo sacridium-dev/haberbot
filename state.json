@@ -170,7 +170,8 @@
   "https://www.trthaber.com/haber/gundem/asgari-ucret-tespit-komisyonu-karari-resmi-gazetede-967818.html",
   "https://www.trthaber.com/haber/turkiye/ankarada-17-ton-423-kilogram-kacak-bal-ele-gecirildi-967836.html",
   "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi-967896.html",
-  "https://www.trthaber.com/haber/gundem/14-ilde-alihan-kuris-suc-orgutune-operasyon-14-supheli-tutuklandi-967924.html"
+  "https://www.trthaber.com/haber/gundem/14-ilde-alihan-kuris-suc-orgutune-operasyon-14-supheli-tutuklandi-967924.html",
+  "https://www.trthaber.com/haber/turkiye/uyusturucu-operasyonlarinda-yakalanan-15-kisi-tutuklandi-967939.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1441,6 +1442,14 @@
    "prog": 5,
    "tempo": 100,
    "tohum": 294830071
+  },
+  {
+   "ad": "elektronik",
+   "gam": "frig",
+   "ton": 10,
+   "prog": 2,
+   "tempo": 124,
+   "tohum": 563570042
   }
  ]
 }
