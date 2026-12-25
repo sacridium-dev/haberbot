@@ -167,7 +167,8 @@
   "https://www.trthaber.com/haber/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede-967713.html",
   "https://www.trthaber.com/haber/turkiye/kerem-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi-967779.html",
   "https://www.trthaber.com/haber/gundem/bakan-ciftci-vanin-muradiye-ilcesine-230-yasam-konteyneri-sevk-edildi-967806.html",
-  "https://www.trthaber.com/haber/gundem/asgari-ucret-tespit-komisyonu-karari-resmi-gazetede-967818.html"
+  "https://www.trthaber.com/haber/gundem/asgari-ucret-tespit-komisyonu-karari-resmi-gazetede-967818.html",
+  "https://www.trthaber.com/haber/turkiye/ankarada-17-ton-423-kilogram-kacak-bal-ele-gecirildi-967836.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1414,6 +1415,14 @@
    "prog": 5,
    "tempo": 76,
    "tohum": 986128014
+  },
+  {
+   "ad": "gerilim",
+   "gam": "frig",
+   "ton": 9,
+   "prog": 5,
+   "tempo": 85,
+   "tohum": 683147477
   }
  ]
 }
