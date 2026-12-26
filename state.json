@@ -173,7 +173,8 @@
   "https://www.trthaber.com/haber/gundem/14-ilde-alihan-kuris-suc-orgutune-operasyon-14-supheli-tutuklandi-967924.html",
   "https://www.trthaber.com/haber/turkiye/uyusturucu-operasyonlarinda-yakalanan-15-kisi-tutuklandi-967939.html",
   "https://www.trthaber.com/haber/turkiye/ankarada-sanal-tetik-operasyonlarinda-11-kisi-gozaltina-alindi-967946.html",
-  "https://www.trthaber.com/haber/gundem/izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-967984.html"
+  "https://www.trthaber.com/haber/gundem/izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-967984.html",
+  "https://www.trthaber.com/haber/turkiye/kuzey-marmara-otoyolunda-ters-yonde-ilerleyen-surucunun-ehliyetine-el-konuldu-967994.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1468,6 +1469,14 @@
    "prog": 4,
    "tempo": 81,
    "tohum": 208394084
+  },
+  {
+   "ad": "gerilim",
+   "gam": "minör",
+   "ton": 8,
+   "prog": 0,
+   "tempo": 91,
+   "tohum": 669795316
   }
  ]
 }
