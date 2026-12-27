@@ -178,7 +178,8 @@
   "https://www.trthaber.com/haber/gundem/turkiyeden-suudi-arabistana-yonelik-saldiriya-tepki-968002.html",
   "https://www.trthaber.com/haber/turkiye/kaza-yapan-alkollu-surucunun-ehliyetine-6-ay-el-konuldu-968005.html",
   "https://www.trthaber.com/haber/turkiye/5-milyon-kisinin-tapu-engeli-kalkti-968026.html",
-  "https://www.trthaber.com/haber/turkiye/ankarada-uyusturucu-operasyonu-31-supheli-tutuklandi-968050.html"
+  "https://www.trthaber.com/haber/turkiye/ankarada-uyusturucu-operasyonu-31-supheli-tutuklandi-968050.html",
+  "https://www.trthaber.com/haber/turkiye/isparta-ve-konyanin-bazi-ilcelerinde-egitime-kar-engeli-968057.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1513,6 +1514,14 @@
    "prog": 0,
    "tempo": 71,
    "tohum": 285886110
+  },
+  {
+   "ad": "yaylı",
+   "gam": "harmonik",
+   "ton": 2,
+   "prog": 3,
+   "tempo": 83,
+   "tohum": 561918340
   }
  ]
 }
