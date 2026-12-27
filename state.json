@@ -176,7 +176,8 @@
   "https://www.trthaber.com/haber/gundem/izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-967984.html",
   "https://www.trthaber.com/haber/turkiye/kuzey-marmara-otoyolunda-ters-yonde-ilerleyen-surucunun-ehliyetine-el-konuldu-967994.html",
   "https://www.trthaber.com/haber/gundem/turkiyeden-suudi-arabistana-yonelik-saldiriya-tepki-968002.html",
-  "https://www.trthaber.com/haber/turkiye/kaza-yapan-alkollu-surucunun-ehliyetine-6-ay-el-konuldu-968005.html"
+  "https://www.trthaber.com/haber/turkiye/kaza-yapan-alkollu-surucunun-ehliyetine-6-ay-el-konuldu-968005.html",
+  "https://www.trthaber.com/haber/turkiye/5-milyon-kisinin-tapu-engeli-kalkti-968026.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1495,6 +1496,14 @@
    "prog": 4,
    "tempo": 124,
    "tohum": 360438620
+  },
+  {
+   "ad": "zil",
+   "gam": "majör",
+   "ton": 10,
+   "prog": 2,
+   "tempo": 80,
+   "tohum": 717306028
   }
  ]
 }
