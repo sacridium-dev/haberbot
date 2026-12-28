@@ -180,7 +180,8 @@
   "https://www.trthaber.com/haber/turkiye/5-milyon-kisinin-tapu-engeli-kalkti-968026.html",
   "https://www.trthaber.com/haber/turkiye/ankarada-uyusturucu-operasyonu-31-supheli-tutuklandi-968050.html",
   "https://www.trthaber.com/haber/turkiye/isparta-ve-konyanin-bazi-ilcelerinde-egitime-kar-engeli-968057.html",
-  "https://www.trthaber.com/haber/turkiye/ege-denizinde-5-buyuklugunde-deprem-968062.html"
+  "https://www.trthaber.com/haber/turkiye/ege-denizinde-5-buyuklugunde-deprem-968062.html",
+  "https://www.trthaber.com/haber/gundem/prof-dr-medaim-yanik-vefat-etti-968096.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1531,6 +1532,14 @@
    "prog": 3,
    "tempo": 101,
    "tohum": 13634694
+  },
+  {
+   "ad": "elektronik",
+   "gam": "dorian",
+   "ton": 11,
+   "prog": 0,
+   "tempo": 132,
+   "tohum": 714971205
   }
  ]
 }
