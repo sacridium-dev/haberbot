@@ -184,7 +184,8 @@
   "https://www.trthaber.com/haber/gundem/prof-dr-medaim-yanik-vefat-etti-968096.html",
   "https://www.trthaber.com/haber/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi-968169.html",
   "https://www.trthaber.com/haber/turkiye/corumda-park-halindeki-traktorde-yangin-cikti-4-arac-zarar-gordu-968182.html",
-  "https://www.trthaber.com/haber/turkiye/icisleri-bakanligindan-motokuryeler-icin-guvenli-surus-uyarisi-968278.html"
+  "https://www.trthaber.com/haber/turkiye/icisleri-bakanligindan-motokuryeler-icin-guvenli-surus-uyarisi-968278.html",
+  "https://www.trthaber.com/haber/gundem/iletisim-baskani-burhanettin-duran-trt-haberde-968338.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1567,6 +1568,14 @@
    "prog": 4,
    "tempo": 85,
    "tohum": 908500850
+  },
+  {
+   "ad": "yaylı",
+   "gam": "minör",
+   "ton": 2,
+   "prog": 4,
+   "tempo": 74,
+   "tohum": 112428514
   }
  ]
 }
