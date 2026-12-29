@@ -182,7 +182,8 @@
   "https://www.trthaber.com/haber/turkiye/isparta-ve-konyanin-bazi-ilcelerinde-egitime-kar-engeli-968057.html",
   "https://www.trthaber.com/haber/turkiye/ege-denizinde-5-buyuklugunde-deprem-968062.html",
   "https://www.trthaber.com/haber/gundem/prof-dr-medaim-yanik-vefat-etti-968096.html",
-  "https://www.trthaber.com/haber/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi-968169.html"
+  "https://www.trthaber.com/haber/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi-968169.html",
+  "https://www.trthaber.com/haber/turkiye/corumda-park-halindeki-traktorde-yangin-cikti-4-arac-zarar-gordu-968182.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1549,6 +1550,14 @@
    "prog": 0,
    "tempo": 73,
    "tohum": 601593339
+  },
+  {
+   "ad": "piyano",
+   "gam": "minör",
+   "ton": 7,
+   "prog": 3,
+   "tempo": 64,
+   "tohum": 753110544
   }
  ]
 }
