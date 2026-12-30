@@ -187,7 +187,8 @@
   "https://www.trthaber.com/haber/turkiye/icisleri-bakanligindan-motokuryeler-icin-guvenli-surus-uyarisi-968278.html",
   "https://www.trthaber.com/haber/gundem/iletisim-baskani-burhanettin-duran-trt-haberde-968338.html",
   "https://www.trthaber.com/haber/turkiye/adanada-kacak-sigara-uretilen-fabrikaya-operasyon-32-gozalti-968350.html",
-  "https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html"
+  "https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html",
+  "https://www.trthaber.com/haber/gundem/cimere-7-milyon-525-bin-basvuru-yapildi-968494.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1594,6 +1595,14 @@
    "prog": 0,
    "tempo": 74,
    "tohum": 885398542
+  },
+  {
+   "ad": "nabız",
+   "gam": "harmonik",
+   "ton": 7,
+   "prog": 1,
+   "tempo": 100,
+   "tohum": 74320352
   }
  ]
 }
