@@ -191,7 +191,8 @@
   "https://www.trthaber.com/haber/gundem/cimere-7-milyon-525-bin-basvuru-yapildi-968494.html",
   "https://www.trthaber.com/haber/gundem/turkiyeden-mozambikte-gerceklestirilen-teror-saldirilarina-tepki-968513.html",
   "https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html",
-  "https://www.trthaber.com/haber/gundem/bakan-fidan-2026da-84-ulkeden-244-mevkidasiyla-bir-araya-geldi-968613.html"
+  "https://www.trthaber.com/haber/gundem/bakan-fidan-2026da-84-ulkeden-244-mevkidasiyla-bir-araya-geldi-968613.html",
+  "https://www.trthaber.com/haber/gundem/milli-sporculardan-2026da-7027-madalya-968672.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1630,6 +1631,14 @@
    "prog": 5,
    "tempo": 132,
    "tohum": 595504485
+  },
+  {
+   "ad": "piyano",
+   "gam": "minör",
+   "ton": 5,
+   "prog": 4,
+   "tempo": 64,
+   "tohum": 953382471
   }
  ]
 }
