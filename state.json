@@ -190,7 +190,8 @@
   "https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html",
   "https://www.trthaber.com/haber/gundem/cimere-7-milyon-525-bin-basvuru-yapildi-968494.html",
   "https://www.trthaber.com/haber/gundem/turkiyeden-mozambikte-gerceklestirilen-teror-saldirilarina-tepki-968513.html",
-  "https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html"
+  "https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html",
+  "https://www.trthaber.com/haber/gundem/bakan-fidan-2026da-84-ulkeden-244-mevkidasiyla-bir-araya-geldi-968613.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1621,6 +1622,14 @@
    "prog": 5,
    "tempo": 74,
    "tohum": 477555424
+  },
+  {
+   "ad": "elektronik",
+   "gam": "minör",
+   "ton": 11,
+   "prog": 5,
+   "tempo": 132,
+   "tohum": 595504485
   }
  ]
 }
