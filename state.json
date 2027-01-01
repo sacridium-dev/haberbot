@@ -195,7 +195,8 @@
   "https://www.trthaber.com/haber/gundem/milli-sporculardan-2026da-7027-madalya-968672.html",
   "https://www.trthaber.com/haber/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-968705.html",
   "https://www.trthaber.com/haber/gundem/herkes-sussa-biz-susmayiz-diyen-670-bin-kisi-yilin-ilk-gununde-galata-koprusunde-968734.html",
-  "https://www.trthaber.com/haber/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti-968804.html"
+  "https://www.trthaber.com/haber/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti-968804.html",
+  "https://www.trthaber.com/haber/gundem/disisleri-bakanligindan-katil-israilin-gazzeye-yonelik-saldirilarina-tepki-968812.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1666,6 +1667,14 @@
    "prog": 5,
    "tempo": 87,
    "tohum": 900376542
+  },
+  {
+   "ad": "yaylı",
+   "gam": "harmonik",
+   "ton": 3,
+   "prog": 5,
+   "tempo": 79,
+   "tohum": 118064779
   }
  ]
 }
