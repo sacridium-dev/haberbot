@@ -193,7 +193,8 @@
   "https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html",
   "https://www.trthaber.com/haber/gundem/bakan-fidan-2026da-84-ulkeden-244-mevkidasiyla-bir-araya-geldi-968613.html",
   "https://www.trthaber.com/haber/gundem/milli-sporculardan-2026da-7027-madalya-968672.html",
-  "https://www.trthaber.com/haber/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-968705.html"
+  "https://www.trthaber.com/haber/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-968705.html",
+  "https://www.trthaber.com/haber/gundem/herkes-sussa-biz-susmayiz-diyen-670-bin-kisi-yilin-ilk-gununde-galata-koprusunde-968734.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1648,6 +1649,14 @@
    "prog": 5,
    "tempo": 82,
    "tohum": 206215450
+  },
+  {
+   "ad": "nabız",
+   "gam": "majör",
+   "ton": 4,
+   "prog": 5,
+   "tempo": 98,
+   "tohum": 183600778
   }
  ]
 }
