@@ -197,7 +197,8 @@
   "https://www.trthaber.com/haber/gundem/herkes-sussa-biz-susmayiz-diyen-670-bin-kisi-yilin-ilk-gununde-galata-koprusunde-968734.html",
   "https://www.trthaber.com/haber/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti-968804.html",
   "https://www.trthaber.com/haber/gundem/disisleri-bakanligindan-katil-israilin-gazzeye-yonelik-saldirilarina-tepki-968812.html",
-  "https://www.trthaber.com/haber/turkiye/komurhan-koprusunden-6-yilda-207-milyon-arac-gecti-968961.html"
+  "https://www.trthaber.com/haber/turkiye/komurhan-koprusunden-6-yilda-207-milyon-arac-gecti-968961.html",
+  "https://www.trthaber.com/haber/gundem/dhmi-istanbul-ve-esenboga-havalimanlarimizda-74-ucus-iptal-edildi-969072.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1684,6 +1685,14 @@
    "prog": 0,
    "tempo": 65,
    "tohum": 178570458
+  },
+  {
+   "ad": "elektronik",
+   "gam": "frig",
+   "ton": 2,
+   "prog": 5,
+   "tempo": 132,
+   "tohum": 333423808
   }
  ]
 }
