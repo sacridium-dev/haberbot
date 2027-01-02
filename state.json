@@ -196,7 +196,8 @@
   "https://www.trthaber.com/haber/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-968705.html",
   "https://www.trthaber.com/haber/gundem/herkes-sussa-biz-susmayiz-diyen-670-bin-kisi-yilin-ilk-gununde-galata-koprusunde-968734.html",
   "https://www.trthaber.com/haber/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti-968804.html",
-  "https://www.trthaber.com/haber/gundem/disisleri-bakanligindan-katil-israilin-gazzeye-yonelik-saldirilarina-tepki-968812.html"
+  "https://www.trthaber.com/haber/gundem/disisleri-bakanligindan-katil-israilin-gazzeye-yonelik-saldirilarina-tepki-968812.html",
+  "https://www.trthaber.com/haber/turkiye/komurhan-koprusunden-6-yilda-207-milyon-arac-gecti-968961.html"
  ],
  "kanallar": {
   "tiktok": "6b1fd48fce80d47a49ae642c",
@@ -1675,6 +1676,14 @@
    "prog": 5,
    "tempo": 79,
    "tohum": 118064779
+  },
+  {
+   "ad": "piyano",
+   "gam": "minör",
+   "ton": 11,
+   "prog": 0,
+   "tempo": 65,
+   "tohum": 178570458
   }
  ]
 }
